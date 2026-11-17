@@ -1,0 +1,23 @@
+id,sheet,col,column,row_first,p0,m,s,shift,d1,k,q,thr,dec,expected_unmatched
+1I-A,Fig. 1I,A,Ctrl (Elicited mature leaf node 2),4,0,1.25,0.25,0.0025,,1,,,2,0
+1I-B,Fig. 1I,B,W + W (Elicited mature leaf node 2),4,70,0.95,0.25,0.0025,,1,,,2,0
+1I-C,Fig. 1I,C,W + OS (Elicited mature leaf node 2),4,141,0.8,0.25,0.0025,,1,,,2,0
+1I-D,Fig. 1I,D,Ctrl (Systemic mature leaf node 1),4,422,1.25,0.25,0.0025,2,1.105,,,2,17
+1I-E,Fig. 1I,E,W + W (Systemic mature leaf node 1),4,494,1.2,0.3,0.0025,2,1.0935,,,2,11
+1I-H,Fig. 1I,H,W + W (Systemic immature leaf node -2),4,705,0.65,0.15,0.0025,2,1.145,,,2,21
+5B-25,Fig. 5B,B,25 (Sucrose feeding mM),4,324,1.2,0.7,0,,1,,0.1,2,0
+5B-50,Fig. 5B,C,50 (Sucrose feeding mM),4,405,1,0.7,0,2,0.9,,0.1,2,0
+S12-G25,Fig. S12,B,25 (Glucose feeding mM),4,485,1.3,0.7,0,,1,,0.1,2,0
+S12-G50,Fig. S12,C,50 (Glucose feeding mM),4,566,1.2,0.7,0,,1,,0.1,2,0
+S12-F25,Fig. S12,F,25 (Fructose feeding mM),4,646,1.2,0.7,0,,1,,0.1,2,0
+S12-F50,Fig. S12,G,50 (Fructose feeding mM),4,727,1,0.7,0,,1,,0.1,2,0
+S1-D,Fig. S1,D,Ctrl (Root biomass g; B),3,778,0.8,0.2,0,,1,,,2,0
+S1-E,Fig. S1,E,W + W (Root biomass g; B),3,793,0.65,0.15,0,,1,,,2,0
+S1-F,Fig. S1,F,W + OS (Root biomass g; B),3,808,0.45,0.15,0,,1,,,2,1
+S6-H-WT,Fig. S6,A,WT (Early height cm; H),23,0,23,5,0,2,1,,,1,0
+S6-H-KD1,Fig. S6,B,SWEET11-KD-1 (Early height cm; H),23,15,34,7,0,2,1,,,1,0
+S6-H-KD6,Fig. S6,C,SWEET11-KD-6 (Early height cm; H),23,45,30,6,0,2,1,,,1,0
+S6-J-WT,Fig. S6,I,WT (Root biomass g; J),23,150,0.8,0.2,0,,1,0.02,,2,0
+S6-J-KD1,Fig. S6,J,SWEET11-KD-1 (Root biomass g; J),23,195,0.5,0.3,0,,1,0.02,,2,1
+S6-J-KD6,Fig. S6,K,SWEET11-KD-6 (Root biomass g; J),23,180,0.4,0.16,0,,1,0.02,,2,2
+S22-F,Fig. S22,F,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),24,519,1.1,0.6,0,2,0.6667,,,2,7

@@ -1,0 +1,988 @@
+recipe,sheet,cell,column,row,stream_position,published,generated,diff
+1I-A,Fig. 1I,A4,Ctrl (Elicited mature leaf node 2),4,0,0.95,0.9507335626536447,-7.34e-04
+1I-A,Fig. 1I,A5,Ctrl (Elicited mature leaf node 2),5,1,1.32,1.321857310527665,-1.86e-03
+1I-A,Fig. 1I,A6,Ctrl (Elicited mature leaf node 2),6,2,1.52,1.5236102941707639,-3.61e-03
+1I-A,Fig. 1I,A7,Ctrl (Elicited mature leaf node 2),7,3,0.67,0.6660755743426626,3.92e-03
+1I-A,Fig. 1I,A8,Ctrl (Elicited mature leaf node 2),8,4,1.36,1.3597811722027624,2.19e-04
+1I-A,Fig. 1I,A9,Ctrl (Elicited mature leaf node 2),9,5,1.38,1.3790139730393935,9.86e-04
+1I-A,Fig. 1I,A10,Ctrl (Elicited mature leaf node 2),10,6,1.11,1.1088150099663379,1.18e-03
+1I-A,Fig. 1I,A11,Ctrl (Elicited mature leaf node 2),11,7,1.12,1.1158420360539532,4.16e-03
+1I-A,Fig. 1I,A12,Ctrl (Elicited mature leaf node 2),12,8,1.11,1.1113870002266792,-1.39e-03
+1I-A,Fig. 1I,A13,Ctrl (Elicited mature leaf node 2),13,9,1.03,1.029990542738974,9.46e-06
+1I-A,Fig. 1I,A14,Ctrl (Elicited mature leaf node 2),14,10,1.13,1.1332018250616132,-3.20e-03
+1I-A,Fig. 1I,A15,Ctrl (Elicited mature leaf node 2),15,11,1,1.002903388785074,-2.90e-03
+1I-A,Fig. 1I,A16,Ctrl (Elicited mature leaf node 2),16,12,1.06,1.0584365263405024,1.56e-03
+1I-A,Fig. 1I,A17,Ctrl (Elicited mature leaf node 2),17,13,1.27,1.2686147043190672,1.39e-03
+1I-A,Fig. 1I,A18,Ctrl (Elicited mature leaf node 2),18,14,1.49,1.4923735147426929,-2.37e-03
+1I-A,Fig. 1I,A19,Ctrl (Elicited mature leaf node 2),19,15,1.22,1.2249286264023063,-4.93e-03
+1I-A,Fig. 1I,A20,Ctrl (Elicited mature leaf node 2),20,16,1.12,1.1247476235483393,-4.75e-03
+1I-A,Fig. 1I,A21,Ctrl (Elicited mature leaf node 2),21,17,1.02,1.0247011458425472,-4.70e-03
+1I-A,Fig. 1I,A22,Ctrl (Elicited mature leaf node 2),22,18,1.04,1.043207079932765,-3.21e-03
+1I-A,Fig. 1I,A23,Ctrl (Elicited mature leaf node 2),23,19,1.86,1.8564587946223352,3.54e-03
+1I-A,Fig. 1I,A24,Ctrl (Elicited mature leaf node 2),24,20,1.29,1.2860220550380077,3.98e-03
+1I-A,Fig. 1I,A25,Ctrl (Elicited mature leaf node 2),25,21,1.13,1.1298285258272642,1.71e-04
+1I-A,Fig. 1I,A26,Ctrl (Elicited mature leaf node 2),26,22,1.14,1.142363031911693,-2.36e-03
+1I-A,Fig. 1I,A27,Ctrl (Elicited mature leaf node 2),27,23,1.37,1.3673973602514633,2.60e-03
+1I-A,Fig. 1I,A28,Ctrl (Elicited mature leaf node 2),28,24,1.08,1.079069938265631,9.30e-04
+1I-A,Fig. 1I,A29,Ctrl (Elicited mature leaf node 2),29,25,0.89,0.8904487724033819,-4.49e-04
+1I-A,Fig. 1I,A30,Ctrl (Elicited mature leaf node 2),30,26,1.4,1.396188930225182,3.81e-03
+1I-A,Fig. 1I,A31,Ctrl (Elicited mature leaf node 2),31,27,1,0.9965860692590303,3.41e-03
+1I-A,Fig. 1I,A32,Ctrl (Elicited mature leaf node 2),32,28,1.25,1.2487154249089545,1.28e-03
+1I-A,Fig. 1I,A33,Ctrl (Elicited mature leaf node 2),33,29,1.02,1.0185128497079015,1.49e-03
+1I-A,Fig. 1I,A34,Ctrl (Elicited mature leaf node 2),34,30,1.53,1.5280743865500657,1.93e-03
+1I-A,Fig. 1I,A35,Ctrl (Elicited mature leaf node 2),35,31,1.13,1.1336017302827357,-3.60e-03
+1I-A,Fig. 1I,A36,Ctrl (Elicited mature leaf node 2),36,32,1.08,1.0751399906218735,4.86e-03
+1I-A,Fig. 1I,A37,Ctrl (Elicited mature leaf node 2),37,33,1.13,1.1271854848513096,2.81e-03
+1I-A,Fig. 1I,A38,Ctrl (Elicited mature leaf node 2),38,34,0.85,0.845226632730324,4.77e-03
+1I-A,Fig. 1I,A39,Ctrl (Elicited mature leaf node 2),39,35,0.96,0.9605951844764533,-5.95e-04
+1I-A,Fig. 1I,A40,Ctrl (Elicited mature leaf node 2),40,36,0.71,0.7074900877628315,2.51e-03
+1I-A,Fig. 1I,A41,Ctrl (Elicited mature leaf node 2),41,37,0.92,0.9172517019749928,2.75e-03
+1I-A,Fig. 1I,A42,Ctrl (Elicited mature leaf node 2),42,38,1.18,1.1789265353090717,1.07e-03
+1I-A,Fig. 1I,A43,Ctrl (Elicited mature leaf node 2),43,39,1.14,1.1360256148984724,3.97e-03
+1I-A,Fig. 1I,A44,Ctrl (Elicited mature leaf node 2),44,40,1.61,1.6148740663217829,-4.87e-03
+1I-A,Fig. 1I,A45,Ctrl (Elicited mature leaf node 2),45,41,0.99,0.9853393190813546,4.66e-03
+1I-A,Fig. 1I,A46,Ctrl (Elicited mature leaf node 2),46,42,1.04,1.0386588415656233,1.34e-03
+1I-A,Fig. 1I,A47,Ctrl (Elicited mature leaf node 2),47,43,1.18,1.1823442495106364,-2.34e-03
+1I-A,Fig. 1I,A48,Ctrl (Elicited mature leaf node 2),48,44,1,1.0039149809260837,-3.91e-03
+1I-A,Fig. 1I,A49,Ctrl (Elicited mature leaf node 2),49,45,1.01,1.0103714205319876,-3.71e-04
+1I-A,Fig. 1I,A50,Ctrl (Elicited mature leaf node 2),50,46,0.98,0.9756704518395585,4.33e-03
+1I-A,Fig. 1I,A51,Ctrl (Elicited mature leaf node 2),51,47,0.94,0.9395035285902649,4.96e-04
+1I-A,Fig. 1I,A52,Ctrl (Elicited mature leaf node 2),52,48,1.12,1.121542970253161,-1.54e-03
+1I-A,Fig. 1I,A53,Ctrl (Elicited mature leaf node 2),53,49,1.13,1.128287510683325,1.71e-03
+1I-A,Fig. 1I,A54,Ctrl (Elicited mature leaf node 2),54,50,0.8,0.8009921857995128,-9.92e-04
+1I-A,Fig. 1I,A55,Ctrl (Elicited mature leaf node 2),55,51,1.11,1.1069810188276668,3.02e-03
+1I-A,Fig. 1I,A56,Ctrl (Elicited mature leaf node 2),56,52,0.98,0.9752775938933046,4.72e-03
+1I-A,Fig. 1I,A57,Ctrl (Elicited mature leaf node 2),57,53,1,0.9987594976269976,1.24e-03
+1I-A,Fig. 1I,A58,Ctrl (Elicited mature leaf node 2),58,54,1.21,1.2119226191107952,-1.92e-03
+1I-A,Fig. 1I,A59,Ctrl (Elicited mature leaf node 2),59,55,1.39,1.3932639547486292,-3.26e-03
+1I-A,Fig. 1I,A60,Ctrl (Elicited mature leaf node 2),60,56,1.66,1.6644543682037654,-4.45e-03
+1I-A,Fig. 1I,A61,Ctrl (Elicited mature leaf node 2),61,57,1.06,1.059161644014076,8.38e-04
+1I-A,Fig. 1I,A62,Ctrl (Elicited mature leaf node 2),62,58,1.65,1.653977407214324,-3.98e-03
+1I-A,Fig. 1I,A63,Ctrl (Elicited mature leaf node 2),63,59,0.96,0.9630478630763974,-3.05e-03
+1I-A,Fig. 1I,A64,Ctrl (Elicited mature leaf node 2),64,60,1.42,1.4166471160832017,3.35e-03
+1I-A,Fig. 1I,A65,Ctrl (Elicited mature leaf node 2),65,61,1.89,1.889747767679464,2.52e-04
+1I-A,Fig. 1I,A66,Ctrl (Elicited mature leaf node 2),66,62,1.24,1.2438099025490406,-3.81e-03
+1I-A,Fig. 1I,A67,Ctrl (Elicited mature leaf node 2),67,63,1.09,1.0850916050845105,4.91e-03
+1I-A,Fig. 1I,A68,Ctrl (Elicited mature leaf node 2),68,64,1.25,1.2505988110722563,-5.99e-04
+1I-A,Fig. 1I,A69,Ctrl (Elicited mature leaf node 2),69,65,1.7,1.6967711120358566,3.23e-03
+1I-A,Fig. 1I,A70,Ctrl (Elicited mature leaf node 2),70,66,0.97,0.9678480658122728,2.15e-03
+1I-A,Fig. 1I,A71,Ctrl (Elicited mature leaf node 2),71,67,1.59,1.5944567948558155,-4.46e-03
+1I-A,Fig. 1I,A72,Ctrl (Elicited mature leaf node 2),72,68,1.58,1.58489119769559,-4.89e-03
+1I-A,Fig. 1I,A73,Ctrl (Elicited mature leaf node 2),73,69,1.34,1.3366181993009543,3.38e-03
+1I-B,Fig. 1I,B4,W + W (Elicited mature leaf node 2),4,70,0.95,0.9542232096104893,-4.22e-03
+1I-B,Fig. 1I,B5,W + W (Elicited mature leaf node 2),5,71,0.84,0.8386328154596429,1.37e-03
+1I-B,Fig. 1I,B6,W + W (Elicited mature leaf node 2),6,72,0.86,0.8608690167815166,-8.69e-04
+1I-B,Fig. 1I,B7,W + W (Elicited mature leaf node 2),7,73,1.11,1.114571641875787,-4.57e-03
+1I-B,Fig. 1I,B8,W + W (Elicited mature leaf node 2),8,74,1.47,1.4700677153327357,-6.77e-05
+1I-B,Fig. 1I,B9,W + W (Elicited mature leaf node 2),9,75,0.91,0.9141503968832574,-4.15e-03
+1I-B,Fig. 1I,B10,W + W (Elicited mature leaf node 2),10,76,0.6,0.6048247633246271,-4.82e-03
+1I-B,Fig. 1I,B11,W + W (Elicited mature leaf node 2),11,77,0.77,0.7716045557224613,-1.60e-03
+1I-B,Fig. 1I,B12,W + W (Elicited mature leaf node 2),12,78,1.02,1.0170654405419632,2.93e-03
+1I-B,Fig. 1I,B13,W + W (Elicited mature leaf node 2),13,79,0.87,0.8732352212597001,-3.24e-03
+1I-B,Fig. 1I,B14,W + W (Elicited mature leaf node 2),14,80,0.91,0.9080525105839263,1.95e-03
+1I-B,Fig. 1I,B15,W + W (Elicited mature leaf node 2),15,81,0.91,0.9100014807863648,-1.48e-06
+1I-B,Fig. 1I,B16,W + W (Elicited mature leaf node 2),16,82,0.61,0.6094245285308264,5.75e-04
+1I-B,Fig. 1I,B17,W + W (Elicited mature leaf node 2),17,83,0.91,0.9090532073964916,9.47e-04
+1I-B,Fig. 1I,B18,W + W (Elicited mature leaf node 2),18,84,1.17,1.1650580642804709,4.94e-03
+1I-B,Fig. 1I,B19,W + W (Elicited mature leaf node 2),19,85,1.13,1.1269021779170632,3.10e-03
+1I-B,Fig. 1I,B20,W + W (Elicited mature leaf node 2),20,86,1.09,1.0899993377727752,6.62e-07
+1I-B,Fig. 1I,B21,W + W (Elicited mature leaf node 2),21,87,0.85,0.8518170061380942,-1.82e-03
+1I-B,Fig. 1I,B22,W + W (Elicited mature leaf node 2),22,88,0.9,0.9046015573803807,-4.60e-03
+1I-B,Fig. 1I,B23,W + W (Elicited mature leaf node 2),23,89,0.65,0.6538680300993716,-3.87e-03
+1I-B,Fig. 1I,B24,W + W (Elicited mature leaf node 2),24,90,0.94,0.9392102953141689,7.90e-04
+1I-B,Fig. 1I,B25,W + W (Elicited mature leaf node 2),25,91,1.02,1.0162990002489583,3.70e-03
+1I-B,Fig. 1I,B26,W + W (Elicited mature leaf node 2),26,92,1.38,1.3789910018100187,1.01e-03
+1I-B,Fig. 1I,B27,W + W (Elicited mature leaf node 2),27,93,1.2,1.202878313090862,-2.88e-03
+1I-B,Fig. 1I,B28,W + W (Elicited mature leaf node 2),28,94,0.83,0.8286041392496348,1.40e-03
+1I-B,Fig. 1I,B29,W + W (Elicited mature leaf node 2),29,95,1.04,1.0413875742499372,-1.39e-03
+1I-B,Fig. 1I,B30,W + W (Elicited mature leaf node 2),30,96,0.67,0.668847989116538,1.15e-03
+1I-B,Fig. 1I,B31,W + W (Elicited mature leaf node 2),31,97,1.17,1.1720509067380727,-2.05e-03
+1I-B,Fig. 1I,B32,W + W (Elicited mature leaf node 2),32,98,1.2,1.1957291883440306,4.27e-03
+1I-B,Fig. 1I,B33,W + W (Elicited mature leaf node 2),33,99,1.48,1.4827792763439187,-2.78e-03
+1I-B,Fig. 1I,B34,W + W (Elicited mature leaf node 2),34,100,1.06,1.0561308835937462,3.87e-03
+1I-B,Fig. 1I,B35,W + W (Elicited mature leaf node 2),35,101,0.83,0.8338203816176599,-3.82e-03
+1I-B,Fig. 1I,B36,W + W (Elicited mature leaf node 2),36,102,0.97,0.9689983734261153,1.00e-03
+1I-B,Fig. 1I,B37,W + W (Elicited mature leaf node 2),37,103,0.83,0.8268805544015334,3.12e-03
+1I-B,Fig. 1I,B38,W + W (Elicited mature leaf node 2),38,104,0.75,0.746000353217666,4.00e-03
+1I-B,Fig. 1I,B39,W + W (Elicited mature leaf node 2),39,105,0.99,0.9942473199382458,-4.25e-03
+1I-B,Fig. 1I,B40,W + W (Elicited mature leaf node 2),40,106,0.73,0.7284338434388102,1.57e-03
+1I-B,Fig. 1I,B41,W + W (Elicited mature leaf node 2),41,107,0.99,0.9945463469139392,-4.55e-03
+1I-B,Fig. 1I,B42,W + W (Elicited mature leaf node 2),42,108,1.04,1.0412420652537135,-1.24e-03
+1I-B,Fig. 1I,B43,W + W (Elicited mature leaf node 2),43,109,0.94,0.9394737207822165,5.26e-04
+1I-B,Fig. 1I,B44,W + W (Elicited mature leaf node 2),44,110,0.9,0.9035163453209366,-3.52e-03
+1I-B,Fig. 1I,B45,W + W (Elicited mature leaf node 2),45,111,0.79,0.7902325620985599,-2.33e-04
+1I-B,Fig. 1I,B46,W + W (Elicited mature leaf node 2),46,112,0.68,0.6750581921503169,4.94e-03
+1I-B,Fig. 1I,B47,W + W (Elicited mature leaf node 2),47,113,1.16,1.1648185506637645,-4.82e-03
+1I-B,Fig. 1I,B48,W + W (Elicited mature leaf node 2),48,114,0.96,0.9580906315190059,1.91e-03
+1I-B,Fig. 1I,B49,W + W (Elicited mature leaf node 2),49,115,1.16,1.1602851543267088,-2.85e-04
+1I-B,Fig. 1I,B50,W + W (Elicited mature leaf node 2),50,116,0.64,0.6414280371639429,-1.43e-03
+1I-B,Fig. 1I,B51,W + W (Elicited mature leaf node 2),51,117,0.99,0.9947566034415437,-4.76e-03
+1I-B,Fig. 1I,B52,W + W (Elicited mature leaf node 2),52,118,1.12,1.1207915767369196,-7.92e-04
+1I-B,Fig. 1I,B53,W + W (Elicited mature leaf node 2),53,119,0.95,0.9459309058878683,4.07e-03
+1I-B,Fig. 1I,B54,W + W (Elicited mature leaf node 2),54,120,0.9,0.904651957860994,-4.65e-03
+1I-B,Fig. 1I,B55,W + W (Elicited mature leaf node 2),55,121,0.76,0.7570233383250308,2.98e-03
+1I-B,Fig. 1I,B56,W + W (Elicited mature leaf node 2),56,122,1.47,1.4670404969408726,2.96e-03
+1I-B,Fig. 1I,B57,W + W (Elicited mature leaf node 2),57,123,1.14,1.1401253632889576,-1.25e-04
+1I-B,Fig. 1I,B58,W + W (Elicited mature leaf node 2),58,124,1.41,1.4085520755945722,1.45e-03
+1I-B,Fig. 1I,B59,W + W (Elicited mature leaf node 2),59,125,0.97,0.9725149102729969,-2.51e-03
+1I-B,Fig. 1I,B60,W + W (Elicited mature leaf node 2),60,126,0.79,0.7946476752584084,-4.65e-03
+1I-B,Fig. 1I,B61,W + W (Elicited mature leaf node 2),61,127,0.57,0.5741779699915681,-4.18e-03
+1I-B,Fig. 1I,B62,W + W (Elicited mature leaf node 2),62,128,0.79,0.7934750422287371,-3.48e-03
+1I-B,Fig. 1I,B63,W + W (Elicited mature leaf node 2),63,129,1.01,1.00907538312429,9.25e-04
+1I-B,Fig. 1I,B64,W + W (Elicited mature leaf node 2),64,130,1.21,1.205922586866437,4.08e-03
+1I-B,Fig. 1I,B65,W + W (Elicited mature leaf node 2),65,131,1.02,1.0156875337665854,4.31e-03
+1I-B,Fig. 1I,B66,W + W (Elicited mature leaf node 2),66,132,0.66,0.6595129217897198,4.87e-04
+1I-B,Fig. 1I,B67,W + W (Elicited mature leaf node 2),67,133,1.12,1.1196785821312583,3.21e-04
+1I-B,Fig. 1I,B68,W + W (Elicited mature leaf node 2),68,134,0.54,0.5399747662889097,2.52e-05
+1I-B,Fig. 1I,B69,W + W (Elicited mature leaf node 2),69,135,0.86,0.8610369379520246,-1.04e-03
+1I-B,Fig. 1I,B70,W + W (Elicited mature leaf node 2),70,136,0.87,0.87347041779173,-3.47e-03
+1I-B,Fig. 1I,B71,W + W (Elicited mature leaf node 2),71,137,0.47,0.46543848816965766,4.56e-03
+1I-B,Fig. 1I,B72,W + W (Elicited mature leaf node 2),72,138,1.18,1.1825143805977263,-2.51e-03
+1I-B,Fig. 1I,B73,W + W (Elicited mature leaf node 2),73,139,0.8,0.7967821012802812,3.22e-03
+1I-B,Fig. 1I,B74,W + W (Elicited mature leaf node 2),74,140,0.87,0.8689908375006353,1.01e-03
+1I-C,Fig. 1I,C4,W + OS (Elicited mature leaf node 2),4,141,1.15,1.1512869731324056,-1.29e-03
+1I-C,Fig. 1I,C5,W + OS (Elicited mature leaf node 2),5,142,0.96,0.9616686027597374,-1.67e-03
+1I-C,Fig. 1I,C6,W + OS (Elicited mature leaf node 2),6,143,0.78,0.7753920757524043,4.61e-03
+1I-C,Fig. 1I,C7,W + OS (Elicited mature leaf node 2),7,144,0.93,0.9309406946011684,-9.41e-04
+1I-C,Fig. 1I,C8,W + OS (Elicited mature leaf node 2),8,145,0.9,0.9023179518184896,-2.32e-03
+1I-C,Fig. 1I,C9,W + OS (Elicited mature leaf node 2),9,146,1.22,1.218214111857601,1.79e-03
+1I-C,Fig. 1I,C10,W + OS (Elicited mature leaf node 2),10,147,0.87,0.8714733508963707,-1.47e-03
+1I-C,Fig. 1I,C11,W + OS (Elicited mature leaf node 2),11,148,0.93,0.9290681558019218,9.32e-04
+1I-C,Fig. 1I,C12,W + OS (Elicited mature leaf node 2),12,149,0.89,0.8893879937559529,6.12e-04
+1I-C,Fig. 1I,C13,W + OS (Elicited mature leaf node 2),13,150,0.71,0.7081905881259216,1.81e-03
+1I-C,Fig. 1I,C14,W + OS (Elicited mature leaf node 2),14,151,0.83,0.8269048657773094,3.10e-03
+1I-C,Fig. 1I,C15,W + OS (Elicited mature leaf node 2),15,152,1.21,1.2121861612804319,-2.19e-03
+1I-C,Fig. 1I,C16,W + OS (Elicited mature leaf node 2),16,153,0.58,0.5836018814526078,-3.60e-03
+1I-C,Fig. 1I,C17,W + OS (Elicited mature leaf node 2),17,154,0.83,0.8329399996602614,-2.94e-03
+1I-C,Fig. 1I,C18,W + OS (Elicited mature leaf node 2),18,155,1.14,1.1430326652112455,-3.03e-03
+1I-C,Fig. 1I,C19,W + OS (Elicited mature leaf node 2),19,156,0.74,0.7438447282693225,-3.84e-03
+1I-C,Fig. 1I,C20,W + OS (Elicited mature leaf node 2),20,157,0.54,0.5391542980142285,8.46e-04
+1I-C,Fig. 1I,C21,W + OS (Elicited mature leaf node 2),21,158,0.59,0.5850540985910221,4.95e-03
+1I-C,Fig. 1I,C22,W + OS (Elicited mature leaf node 2),22,159,0.7,0.7049682425882362,-4.97e-03
+1I-C,Fig. 1I,C23,W + OS (Elicited mature leaf node 2),23,160,0.59,0.590662481717607,-6.62e-04
+1I-C,Fig. 1I,C24,W + OS (Elicited mature leaf node 2),24,161,0.74,0.7373401519751501,2.66e-03
+1I-C,Fig. 1I,C25,W + OS (Elicited mature leaf node 2),25,162,0.7,0.6988950734145267,1.10e-03
+1I-C,Fig. 1I,C26,W + OS (Elicited mature leaf node 2),26,163,0.76,0.7567373005701417,3.26e-03
+1I-C,Fig. 1I,C27,W + OS (Elicited mature leaf node 2),27,164,0.9,0.9042640244701444,-4.26e-03
+1I-C,Fig. 1I,C28,W + OS (Elicited mature leaf node 2),28,165,0.96,0.9586582820505366,1.34e-03
+1I-C,Fig. 1I,C29,W + OS (Elicited mature leaf node 2),29,166,1.22,1.222051435926178,-2.05e-03
+1I-C,Fig. 1I,C30,W + OS (Elicited mature leaf node 2),30,167,0.79,0.7853265866087523,4.67e-03
+1I-C,Fig. 1I,C31,W + OS (Elicited mature leaf node 2),31,168,0.72,0.7222900218354557,-2.29e-03
+1I-C,Fig. 1I,C32,W + OS (Elicited mature leaf node 2),32,169,1.17,1.1702514292622261,-2.51e-04
+1I-C,Fig. 1I,C33,W + OS (Elicited mature leaf node 2),33,170,1.23,1.2285823494567745,1.42e-03
+1I-C,Fig. 1I,C34,W + OS (Elicited mature leaf node 2),34,171,0.81,0.8133110093893823,-3.31e-03
+1I-C,Fig. 1I,C35,W + OS (Elicited mature leaf node 2),35,172,0.72,0.7193356702166203,6.64e-04
+1I-C,Fig. 1I,C36,W + OS (Elicited mature leaf node 2),36,173,0.35,0.34694114560922606,3.06e-03
+1I-C,Fig. 1I,C37,W + OS (Elicited mature leaf node 2),37,174,1.16,1.155315599686695,4.68e-03
+1I-C,Fig. 1I,C38,W + OS (Elicited mature leaf node 2),38,175,0.59,0.5931043914807848,-3.10e-03
+1I-C,Fig. 1I,C39,W + OS (Elicited mature leaf node 2),39,176,0.52,0.5215593014011709,-1.56e-03
+1I-C,Fig. 1I,C40,W + OS (Elicited mature leaf node 2),40,177,1.56,1.5634414715238218,-3.44e-03
+1I-C,Fig. 1I,C41,W + OS (Elicited mature leaf node 2),41,178,0.86,0.8612553270626677,-1.26e-03
+1I-C,Fig. 1I,C42,W + OS (Elicited mature leaf node 2),42,179,0.79,0.7941853474716736,-4.19e-03
+1I-C,Fig. 1I,C43,W + OS (Elicited mature leaf node 2),43,180,0.12,0.11944511926104917,5.55e-04
+1I-C,Fig. 1I,C44,W + OS (Elicited mature leaf node 2),44,181,0.78,0.777552352889526,2.45e-03
+1I-C,Fig. 1I,C45,W + OS (Elicited mature leaf node 2),45,182,1.05,1.0465079337305991,3.49e-03
+1I-C,Fig. 1I,C46,W + OS (Elicited mature leaf node 2),46,183,0.91,0.9059672288627744,4.03e-03
+1I-C,Fig. 1I,C47,W + OS (Elicited mature leaf node 2),47,184,1.03,1.0305805404025283,-5.81e-04
+1I-C,Fig. 1I,C48,W + OS (Elicited mature leaf node 2),48,185,1.3,1.2984330501710963,1.57e-03
+1I-C,Fig. 1I,C49,W + OS (Elicited mature leaf node 2),49,186,1.09,1.0947771285034067,-4.78e-03
+1I-C,Fig. 1I,C50,W + OS (Elicited mature leaf node 2),50,187,0.68,0.6753157461461952,4.68e-03
+1I-C,Fig. 1I,C51,W + OS (Elicited mature leaf node 2),51,188,0.98,0.978545044616378,1.45e-03
+1I-C,Fig. 1I,C52,W + OS (Elicited mature leaf node 2),52,189,0.75,0.7528959315444803,-2.90e-03
+1I-C,Fig. 1I,C53,W + OS (Elicited mature leaf node 2),53,190,0.67,0.6679823027787843,2.02e-03
+1I-C,Fig. 1I,C54,W + OS (Elicited mature leaf node 2),54,191,0.09,0.08856033624519133,1.44e-03
+1I-C,Fig. 1I,C55,W + OS (Elicited mature leaf node 2),55,192,0.61,0.6050882869340597,4.91e-03
+1I-C,Fig. 1I,C56,W + OS (Elicited mature leaf node 2),56,193,0.92,0.9244536587909211,-4.45e-03
+1I-C,Fig. 1I,C57,W + OS (Elicited mature leaf node 2),57,194,1.34,1.3445081348798318,-4.51e-03
+1I-C,Fig. 1I,C58,W + OS (Elicited mature leaf node 2),58,195,0.93,0.9276736535701965,2.33e-03
+1I-C,Fig. 1I,C59,W + OS (Elicited mature leaf node 2),59,196,0.96,0.9575525509168299,2.45e-03
+1I-C,Fig. 1I,C60,W + OS (Elicited mature leaf node 2),60,197,0.56,0.5610241974666061,-1.02e-03
+1I-C,Fig. 1I,C61,W + OS (Elicited mature leaf node 2),61,198,0.84,0.8431636770295663,-3.16e-03
+1I-C,Fig. 1I,C62,W + OS (Elicited mature leaf node 2),62,199,0.28,0.2829406145281558,-2.94e-03
+1I-C,Fig. 1I,C63,W + OS (Elicited mature leaf node 2),63,200,0.92,0.9238067051423131,-3.81e-03
+1I-C,Fig. 1I,C64,W + OS (Elicited mature leaf node 2),64,201,0.98,0.9766921946412281,3.31e-03
+1I-C,Fig. 1I,C65,W + OS (Elicited mature leaf node 2),65,202,0.85,0.8488784788957643,1.12e-03
+1I-C,Fig. 1I,C66,W + OS (Elicited mature leaf node 2),66,203,0.98,0.9776833788861152,2.32e-03
+1I-C,Fig. 1I,C67,W + OS (Elicited mature leaf node 2),67,204,0.88,0.8804202571653398,-4.20e-04
+1I-C,Fig. 1I,C68,W + OS (Elicited mature leaf node 2),68,205,0.99,0.9926155904919596,-2.62e-03
+1I-C,Fig. 1I,C69,W + OS (Elicited mature leaf node 2),69,206,1.26,1.2631159065519153,-3.12e-03
+1I-C,Fig. 1I,C70,W + OS (Elicited mature leaf node 2),70,207,1.08,1.080590710315649,-5.91e-04
+1I-C,Fig. 1I,C71,W + OS (Elicited mature leaf node 2),71,208,0.81,0.810665989375361,-6.66e-04
+1I-C,Fig. 1I,C72,W + OS (Elicited mature leaf node 2),72,209,0.52,0.523887758800659,-3.89e-03
+1I-C,Fig. 1I,C73,W + OS (Elicited mature leaf node 2),73,210,0.91,0.9070144555962707,2.99e-03
+1I-C,Fig. 1I,C74,W + OS (Elicited mature leaf node 2),74,211,0.7,0.7024411906642092,-2.44e-03
+1I-C,Fig. 1I,C75,W + OS (Elicited mature leaf node 2),75,212,1.18,1.1758732756543702,4.13e-03
+1I-C,Fig. 1I,C76,W + OS (Elicited mature leaf node 2),76,213,0.4,0.40072976503757085,-7.30e-04
+1I-C,Fig. 1I,C77,W + OS (Elicited mature leaf node 2),77,214,0.7,0.6985620528996211,1.44e-03
+1I-C,Fig. 1I,C78,W + OS (Elicited mature leaf node 2),78,215,0.91,0.908002093304355,2.00e-03
+1I-D,Fig. 1I,D4,Ctrl (Systemic mature leaf node 1),4,422,1.36,1.3591499999999999,8.50e-04
+1I-D,Fig. 1I,D6,Ctrl (Systemic mature leaf node 1),6,424,1.57,1.5691,9.00e-04
+1I-D,Fig. 1I,D7,Ctrl (Systemic mature leaf node 1),7,425,1.41,1.4144,-4.40e-03
+1I-D,Fig. 1I,D9,Ctrl (Systemic mature leaf node 1),9,427,1.41,1.4144,-4.40e-03
+1I-D,Fig. 1I,D12,Ctrl (Systemic mature leaf node 1),12,430,1.05,1.04975,2.50e-04
+1I-D,Fig. 1I,D13,Ctrl (Systemic mature leaf node 1),13,431,0.85,0.85085,-8.50e-04
+1I-D,Fig. 1I,D14,Ctrl (Systemic mature leaf node 1),14,432,1.16,1.16025,-2.50e-04
+1I-D,Fig. 1I,D15,Ctrl (Systemic mature leaf node 1),15,433,1.18,1.18235,-2.35e-03
+1I-D,Fig. 1I,D16,Ctrl (Systemic mature leaf node 1),16,434,1.22,1.2155,4.50e-03
+1I-D,Fig. 1I,D19,Ctrl (Systemic mature leaf node 1),19,437,1.58,1.58015,-1.50e-04
+1I-D,Fig. 1I,D20,Ctrl (Systemic mature leaf node 1),20,438,1.03,1.02765,2.35e-03
+1I-D,Fig. 1I,D21,Ctrl (Systemic mature leaf node 1),21,439,1.39,1.3923,-2.30e-03
+1I-D,Fig. 1I,D22,Ctrl (Systemic mature leaf node 1),22,440,1.51,1.5138500000000001,-3.85e-03
+1I-D,Fig. 1I,D24,Ctrl (Systemic mature leaf node 1),24,442,1.44,1.4365,3.50e-03
+1I-D,Fig. 1I,D25,Ctrl (Systemic mature leaf node 1),25,443,1.13,1.1271,2.90e-03
+1I-D,Fig. 1I,D26,Ctrl (Systemic mature leaf node 1),26,444,1.03,1.02765,2.35e-03
+1I-D,Fig. 1I,D28,Ctrl (Systemic mature leaf node 1),28,446,1.46,1.4586000000000001,1.40e-03
+1I-D,Fig. 1I,D29,Ctrl (Systemic mature leaf node 1),29,447,1.27,1.2707499999999998,-7.50e-04
+1I-D,Fig. 1I,D30,Ctrl (Systemic mature leaf node 1),30,448,1.47,1.4696500000000001,3.50e-04
+1I-D,Fig. 1I,D33,Ctrl (Systemic mature leaf node 1),33,451,1.78,1.77905,9.50e-04
+1I-D,Fig. 1I,D34,Ctrl (Systemic mature leaf node 1),34,452,1.76,1.75695,3.05e-03
+1I-D,Fig. 1I,D35,Ctrl (Systemic mature leaf node 1),35,453,1.27,1.2707499999999998,-7.50e-04
+1I-D,Fig. 1I,D37,Ctrl (Systemic mature leaf node 1),37,455,1.2,1.20445,-4.45e-03
+1I-D,Fig. 1I,D38,Ctrl (Systemic mature leaf node 1),38,456,0.97,0.9724,-2.40e-03
+1I-D,Fig. 1I,D39,Ctrl (Systemic mature leaf node 1),39,457,1.05,1.04975,2.50e-04
+1I-D,Fig. 1I,D40,Ctrl (Systemic mature leaf node 1),40,458,1.35,1.3480999999999999,1.90e-03
+1I-D,Fig. 1I,D41,Ctrl (Systemic mature leaf node 1),41,459,1.88,1.8784999999999998,1.50e-03
+1I-D,Fig. 1I,D42,Ctrl (Systemic mature leaf node 1),42,460,1.41,1.4144,-4.40e-03
+1I-D,Fig. 1I,D43,Ctrl (Systemic mature leaf node 1),43,461,1.16,1.16025,-2.50e-04
+1I-D,Fig. 1I,D44,Ctrl (Systemic mature leaf node 1),44,462,1.45,1.4475500000000001,2.45e-03
+1I-D,Fig. 1I,D45,Ctrl (Systemic mature leaf node 1),45,463,1.58,1.58015,-1.50e-04
+1I-D,Fig. 1I,D46,Ctrl (Systemic mature leaf node 1),46,464,1.03,1.02765,2.35e-03
+1I-D,Fig. 1I,D47,Ctrl (Systemic mature leaf node 1),47,465,1.09,1.09395,-3.95e-03
+1I-D,Fig. 1I,D48,Ctrl (Systemic mature leaf node 1),48,466,0.85,0.85085,-8.50e-04
+1I-D,Fig. 1I,D49,Ctrl (Systemic mature leaf node 1),49,467,1.04,1.0387,1.30e-03
+1I-D,Fig. 1I,D50,Ctrl (Systemic mature leaf node 1),50,468,1.14,1.13815,1.85e-03
+1I-D,Fig. 1I,D51,Ctrl (Systemic mature leaf node 1),51,469,1.3,1.3038999999999998,-3.90e-03
+1I-D,Fig. 1I,D54,Ctrl (Systemic mature leaf node 1),54,472,1.46,1.4586000000000001,1.40e-03
+1I-D,Fig. 1I,D55,Ctrl (Systemic mature leaf node 1),55,473,1.23,1.22655,3.45e-03
+1I-D,Fig. 1I,D56,Ctrl (Systemic mature leaf node 1),56,474,1.37,1.3701999999999999,-2.00e-04
+1I-D,Fig. 1I,D58,Ctrl (Systemic mature leaf node 1),58,476,1.25,1.2486499999999998,1.35e-03
+1I-D,Fig. 1I,D59,Ctrl (Systemic mature leaf node 1),59,477,1.68,1.6796,4.00e-04
+1I-D,Fig. 1I,D60,Ctrl (Systemic mature leaf node 1),60,478,1.69,1.69065,-6.50e-04
+1I-D,Fig. 1I,D61,Ctrl (Systemic mature leaf node 1),61,479,1.06,1.0608,-8.00e-04
+1I-D,Fig. 1I,D62,Ctrl (Systemic mature leaf node 1),62,480,1.18,1.18235,-2.35e-03
+1I-D,Fig. 1I,D63,Ctrl (Systemic mature leaf node 1),63,481,1.71,1.71275,-2.75e-03
+1I-D,Fig. 1I,D64,Ctrl (Systemic mature leaf node 1),64,482,0.92,0.9171499999999999,2.85e-03
+1I-D,Fig. 1I,D65,Ctrl (Systemic mature leaf node 1),65,483,1.5,1.5028000000000001,-2.80e-03
+1I-D,Fig. 1I,D66,Ctrl (Systemic mature leaf node 1),66,484,1.45,1.4475500000000001,2.45e-03
+1I-D,Fig. 1I,D67,Ctrl (Systemic mature leaf node 1),67,485,2.27,2.26525,4.75e-03
+1I-D,Fig. 1I,D68,Ctrl (Systemic mature leaf node 1),68,486,0.63,0.6298499999999999,1.50e-04
+1I-D,Fig. 1I,D69,Ctrl (Systemic mature leaf node 1),69,487,1.15,1.1492,8.00e-04
+1I-D,Fig. 1I,D73,Ctrl (Systemic mature leaf node 1),73,491,0.99,0.9945,-4.50e-03
+1I-D,Fig. 1I,D74,Ctrl (Systemic mature leaf node 1),74,492,2,2.00005,-5.00e-05
+1I-D,Fig. 1I,D75,Ctrl (Systemic mature leaf node 1),75,493,0.9,0.89505,4.95e-03
+1I-E,Fig. 1I,E4,W + W (Systemic mature leaf node 1),4,494,0.95,0.9513449999999999,-1.34e-03
+1I-E,Fig. 1I,E5,W + W (Systemic mature leaf node 1),5,495,1.3,1.301265,-1.26e-03
+1I-E,Fig. 1I,E7,W + W (Systemic mature leaf node 1),7,497,1.48,1.476225,3.78e-03
+1I-E,Fig. 1I,E10,W + W (Systemic mature leaf node 1),10,500,1.64,1.64025,-2.50e-04
+1I-E,Fig. 1I,E11,W + W (Systemic mature leaf node 1),11,501,0.92,0.9185399999999999,1.46e-03
+1I-E,Fig. 1I,E12,W + W (Systemic mature leaf node 1),12,502,1.55,1.5527699999999998,-2.77e-03
+1I-E,Fig. 1I,E13,W + W (Systemic mature leaf node 1),13,503,1.28,1.2793949999999998,6.05e-04
+1I-E,Fig. 1I,E14,W + W (Systemic mature leaf node 1),14,504,1.9,1.9026899999999998,-2.69e-03
+1I-E,Fig. 1I,E15,W + W (Systemic mature leaf node 1),15,505,1.24,1.2356549999999997,4.35e-03
+1I-E,Fig. 1I,E16,W + W (Systemic mature leaf node 1),16,506,0.81,0.80919,8.10e-04
+1I-E,Fig. 1I,E18,W + W (Systemic mature leaf node 1),18,508,1.43,1.432485,-2.49e-03
+1I-E,Fig. 1I,E19,W + W (Systemic mature leaf node 1),19,509,1.31,1.3121999999999998,-2.20e-03
+1I-E,Fig. 1I,E20,W + W (Systemic mature leaf node 1),20,510,0.97,0.9732149999999999,-3.21e-03
+1I-E,Fig. 1I,E21,W + W (Systemic mature leaf node 1),21,511,1.04,1.0388249999999999,1.18e-03
+1I-E,Fig. 1I,E22,W + W (Systemic mature leaf node 1),22,512,1.31,1.3121999999999998,-2.20e-03
+1I-E,Fig. 1I,E24,W + W (Systemic mature leaf node 1),24,514,1.19,1.191915,-1.92e-03
+1I-E,Fig. 1I,E25,W + W (Systemic mature leaf node 1),25,515,1.03,1.02789,2.11e-03
+1I-E,Fig. 1I,E26,W + W (Systemic mature leaf node 1),26,516,0.43,0.426465,3.54e-03
+1I-E,Fig. 1I,E27,W + W (Systemic mature leaf node 1),27,517,1.48,1.476225,3.78e-03
+1I-E,Fig. 1I,E28,W + W (Systemic mature leaf node 1),28,518,1.45,1.454355,-4.36e-03
+1I-E,Fig. 1I,E31,W + W (Systemic mature leaf node 1),31,521,1.27,1.26846,1.54e-03
+1I-E,Fig. 1I,E32,W + W (Systemic mature leaf node 1),32,522,1.74,1.738665,1.34e-03
+1I-E,Fig. 1I,E33,W + W (Systemic mature leaf node 1),33,523,1.31,1.3121999999999998,-2.20e-03
+1I-E,Fig. 1I,E34,W + W (Systemic mature leaf node 1),34,524,1.09,1.0935,-3.50e-03
+1I-E,Fig. 1I,E35,W + W (Systemic mature leaf node 1),35,525,1.04,1.0388249999999999,1.18e-03
+1I-E,Fig. 1I,E36,W + W (Systemic mature leaf node 1),36,526,1.2,1.20285,-2.85e-03
+1I-E,Fig. 1I,E37,W + W (Systemic mature leaf node 1),37,527,1.39,1.388745,1.26e-03
+1I-E,Fig. 1I,E38,W + W (Systemic mature leaf node 1),38,528,1.3,1.301265,-1.26e-03
+1I-E,Fig. 1I,E39,W + W (Systemic mature leaf node 1),39,529,1.38,1.37781,2.19e-03
+1I-E,Fig. 1I,E40,W + W (Systemic mature leaf node 1),40,530,1.38,1.37781,2.19e-03
+1I-E,Fig. 1I,E41,W + W (Systemic mature leaf node 1),41,531,1.55,1.5527699999999998,-2.77e-03
+1I-E,Fig. 1I,E42,W + W (Systemic mature leaf node 1),42,532,1.22,1.22472,-4.72e-03
+1I-E,Fig. 1I,E44,W + W (Systemic mature leaf node 1),44,534,1.45,1.454355,-4.36e-03
+1I-E,Fig. 1I,E45,W + W (Systemic mature leaf node 1),45,535,0.92,0.9185399999999999,1.46e-03
+1I-E,Fig. 1I,E46,W + W (Systemic mature leaf node 1),46,536,1.22,1.22472,-4.72e-03
+1I-E,Fig. 1I,E47,W + W (Systemic mature leaf node 1),47,537,1.49,1.48716,2.84e-03
+1I-E,Fig. 1I,E48,W + W (Systemic mature leaf node 1),48,538,1.18,1.18098,-9.80e-04
+1I-E,Fig. 1I,E49,W + W (Systemic mature leaf node 1),49,539,1.43,1.432485,-2.49e-03
+1I-E,Fig. 1I,E50,W + W (Systemic mature leaf node 1),50,540,1.45,1.454355,-4.36e-03
+1I-E,Fig. 1I,E51,W + W (Systemic mature leaf node 1),51,541,1.74,1.738665,1.34e-03
+1I-E,Fig. 1I,E52,W + W (Systemic mature leaf node 1),52,542,1.1,1.1044349999999998,-4.43e-03
+1I-E,Fig. 1I,E53,W + W (Systemic mature leaf node 1),53,543,1.31,1.3121999999999998,-2.20e-03
+1I-E,Fig. 1I,E54,W + W (Systemic mature leaf node 1),54,544,1.13,1.126305,3.70e-03
+1I-E,Fig. 1I,E55,W + W (Systemic mature leaf node 1),55,545,0.94,0.94041,-4.10e-04
+1I-E,Fig. 1I,E56,W + W (Systemic mature leaf node 1),56,546,0.71,0.7107749999999999,-7.75e-04
+1I-E,Fig. 1I,E57,W + W (Systemic mature leaf node 1),57,547,1.38,1.37781,2.19e-03
+1I-E,Fig. 1I,E58,W + W (Systemic mature leaf node 1),58,548,1.51,1.5090299999999999,9.70e-04
+1I-E,Fig. 1I,E60,W + W (Systemic mature leaf node 1),60,550,0.86,0.863865,-3.87e-03
+1I-E,Fig. 1I,E61,W + W (Systemic mature leaf node 1),61,551,0.94,0.94041,-4.10e-04
+1I-E,Fig. 1I,E62,W + W (Systemic mature leaf node 1),62,552,0.94,0.94041,-4.10e-04
+1I-E,Fig. 1I,E63,W + W (Systemic mature leaf node 1),63,553,1.09,1.0935,-3.50e-03
+1I-E,Fig. 1I,E65,W + W (Systemic mature leaf node 1),65,555,1.51,1.5090299999999999,9.70e-04
+1I-E,Fig. 1I,E66,W + W (Systemic mature leaf node 1),66,556,1.05,1.0497599999999998,2.40e-04
+1I-E,Fig. 1I,E67,W + W (Systemic mature leaf node 1),67,557,0.37,0.37179,-1.79e-03
+1I-E,Fig. 1I,E69,W + W (Systemic mature leaf node 1),69,559,1.52,1.5199649999999998,3.50e-05
+1I-E,Fig. 1I,E70,W + W (Systemic mature leaf node 1),70,560,1.08,1.082565,-2.56e-03
+1I-E,Fig. 1I,E71,W + W (Systemic mature leaf node 1),71,561,0.96,0.9622799999999999,-2.28e-03
+1I-E,Fig. 1I,E72,W + W (Systemic mature leaf node 1),72,562,1.21,1.2137850000000001,-3.79e-03
+1I-H,Fig. 1I,H5,W + W (Systemic immature leaf node -2),5,706,0.8,0.8015,-1.50e-03
+1I-H,Fig. 1I,H6,W + W (Systemic immature leaf node -2),6,707,0.58,0.58395,-3.95e-03
+1I-H,Fig. 1I,H9,W + W (Systemic immature leaf node -2),9,710,1.05,1.0534000000000001,-3.40e-03
+1I-H,Fig. 1I,H11,W + W (Systemic immature leaf node -2),11,712,0.68,0.67555,4.45e-03
+1I-H,Fig. 1I,H14,W + W (Systemic immature leaf node -2),14,715,0.54,0.53815,1.85e-03
+1I-H,Fig. 1I,H15,W + W (Systemic immature leaf node -2),15,716,0.29,0.28625,3.75e-03
+1I-H,Fig. 1I,H16,W + W (Systemic immature leaf node -2),16,717,0.74,0.7442500000000001,-4.25e-03
+1I-H,Fig. 1I,H18,W + W (Systemic immature leaf node -2),18,719,1.03,1.0305,-5.00e-04
+1I-H,Fig. 1I,H19,W + W (Systemic immature leaf node -2),19,720,0.4,0.40075,-7.50e-04
+1I-H,Fig. 1I,H22,W + W (Systemic immature leaf node -2),22,723,0.8,0.8015,-1.50e-03
+1I-H,Fig. 1I,H23,W + W (Systemic immature leaf node -2),23,724,0.77,0.7671500000000001,2.85e-03
+1I-H,Fig. 1I,H24,W + W (Systemic immature leaf node -2),24,725,0.64,0.6412000000000001,-1.20e-03
+1I-H,Fig. 1I,H25,W + W (Systemic immature leaf node -2),25,726,0.78,0.7786000000000001,1.40e-03
+1I-H,Fig. 1I,H30,W + W (Systemic immature leaf node -2),30,731,0.93,0.9274500000000001,2.55e-03
+1I-H,Fig. 1I,H31,W + W (Systemic immature leaf node -2),31,732,0.97,0.97325,-3.25e-03
+1I-H,Fig. 1I,H33,W + W (Systemic immature leaf node -2),33,734,0.7,0.69845,1.55e-03
+1I-H,Fig. 1I,H38,W + W (Systemic immature leaf node -2),38,739,0.81,0.81295,-2.95e-03
+1I-H,Fig. 1I,H39,W + W (Systemic immature leaf node -2),39,740,0.86,0.85875,1.25e-03
+1I-H,Fig. 1I,H40,W + W (Systemic immature leaf node -2),40,741,0.7,0.69845,1.55e-03
+1I-H,Fig. 1I,H42,W + W (Systemic immature leaf node -2),42,743,0.58,0.58395,-3.95e-03
+1I-H,Fig. 1I,H43,W + W (Systemic immature leaf node -2),43,744,0.5,0.5038,-3.80e-03
+1I-H,Fig. 1I,H45,W + W (Systemic immature leaf node -2),45,746,1.05,1.0534000000000001,-3.40e-03
+1I-H,Fig. 1I,H47,W + W (Systemic immature leaf node -2),47,748,0.77,0.7671500000000001,2.85e-03
+1I-H,Fig. 1I,H48,W + W (Systemic immature leaf node -2),48,749,0.89,0.8931,-3.10e-03
+1I-H,Fig. 1I,H49,W + W (Systemic immature leaf node -2),49,750,0.73,0.7328,-2.80e-03
+1I-H,Fig. 1I,H50,W + W (Systemic immature leaf node -2),50,751,0.77,0.7671500000000001,2.85e-03
+1I-H,Fig. 1I,H51,W + W (Systemic immature leaf node -2),51,752,0.95,0.9503499999999999,-3.50e-04
+1I-H,Fig. 1I,H52,W + W (Systemic immature leaf node -2),52,753,0.77,0.7671500000000001,2.85e-03
+1I-H,Fig. 1I,H53,W + W (Systemic immature leaf node -2),53,754,0.62,0.6183000000000001,1.70e-03
+1I-H,Fig. 1I,H54,W + W (Systemic immature leaf node -2),54,755,0.81,0.81295,-2.95e-03
+1I-H,Fig. 1I,H55,W + W (Systemic immature leaf node -2),55,756,0.56,0.56105,-1.05e-03
+1I-H,Fig. 1I,H56,W + W (Systemic immature leaf node -2),56,757,0.49,0.49235,-2.35e-03
+1I-H,Fig. 1I,H57,W + W (Systemic immature leaf node -2),57,758,0.72,0.72135,-1.35e-03
+1I-H,Fig. 1I,H58,W + W (Systemic immature leaf node -2),58,759,0.56,0.56105,-1.05e-03
+1I-H,Fig. 1I,H59,W + W (Systemic immature leaf node -2),59,760,0.85,0.8473,2.70e-03
+1I-H,Fig. 1I,H60,W + W (Systemic immature leaf node -2),60,761,0.72,0.72135,-1.35e-03
+1I-H,Fig. 1I,H61,W + W (Systemic immature leaf node -2),61,762,0.62,0.6183000000000001,1.70e-03
+1I-H,Fig. 1I,H62,W + W (Systemic immature leaf node -2),62,763,1.03,1.0305,-5.00e-04
+1I-H,Fig. 1I,H63,W + W (Systemic immature leaf node -2),63,764,0.73,0.7328,-2.80e-03
+1I-H,Fig. 1I,H64,W + W (Systemic immature leaf node -2),64,765,1,0.99615,3.85e-03
+1I-H,Fig. 1I,H65,W + W (Systemic immature leaf node -2),65,766,0.73,0.7328,-2.80e-03
+1I-H,Fig. 1I,H66,W + W (Systemic immature leaf node -2),66,767,0.69,0.6869999999999999,3.00e-03
+1I-H,Fig. 1I,H67,W + W (Systemic immature leaf node -2),67,768,0.81,0.81295,-2.95e-03
+1I-H,Fig. 1I,H68,W + W (Systemic immature leaf node -2),68,769,0.93,0.9274500000000001,2.55e-03
+1I-H,Fig. 1I,H69,W + W (Systemic immature leaf node -2),69,770,1.21,1.2137,-3.70e-03
+1I-H,Fig. 1I,H70,W + W (Systemic immature leaf node -2),70,771,0.57,0.5725,-2.50e-03
+1I-H,Fig. 1I,H71,W + W (Systemic immature leaf node -2),71,772,0.71,0.7099,1.00e-04
+1I-H,Fig. 1I,H72,W + W (Systemic immature leaf node -2),72,773,0.93,0.9274500000000001,2.55e-03
+1I-H,Fig. 1I,H73,W + W (Systemic immature leaf node -2),73,774,0.8,0.8015,-1.50e-03
+1I-H,Fig. 1I,H74,W + W (Systemic immature leaf node -2),74,775,0.71,0.7099,1.00e-04
+1I-H,Fig. 1I,H75,W + W (Systemic immature leaf node -2),75,776,0.53,0.5267000000000001,3.30e-03
+1I-H,Fig. 1I,H76,W + W (Systemic immature leaf node -2),76,777,0.7,0.69845,1.55e-03
+1I-H,Fig. 1I,H77,W + W (Systemic immature leaf node -2),77,778,0.71,0.7099,1.00e-04
+1I-H,Fig. 1I,H78,W + W (Systemic immature leaf node -2),78,779,0.73,0.7328,-2.80e-03
+1I-H,Fig. 1I,H79,W + W (Systemic immature leaf node -2),79,780,1.02,1.01905,9.50e-04
+5B-25,Fig. 5B,B4,25 (Sucrose feeding mM),4,324,1.22,1.2210464948787925,-1.05e-03
+5B-25,Fig. 5B,B5,25 (Sucrose feeding mM),5,325,0.7,0.6983963106505091,1.60e-03
+5B-25,Fig. 5B,B6,25 (Sucrose feeding mM),6,326,1.96,1.9578276688332832,2.17e-03
+5B-25,Fig. 5B,B7,25 (Sucrose feeding mM),7,327,0.53,0.5331201815424946,-3.12e-03
+5B-25,Fig. 5B,B8,25 (Sucrose feeding mM),8,328,1.99,1.98853791030641,1.46e-03
+5B-25,Fig. 5B,B9,25 (Sucrose feeding mM),9,329,0.75,0.7456698878346188,4.33e-03
+5B-25,Fig. 5B,B10,25 (Sucrose feeding mM),10,330,1.4,1.4047290548847082,-4.73e-03
+5B-25,Fig. 5B,B11,25 (Sucrose feeding mM),11,331,1.83,1.8290919070819158,9.08e-04
+5B-25,Fig. 5B,B12,25 (Sucrose feeding mM),12,332,0.84,0.8368803502456882,3.12e-03
+5B-25,Fig. 5B,B13,25 (Sucrose feeding mM),13,333,1.59,1.5881069866415876,1.89e-03
+5B-25,Fig. 5B,B14,25 (Sucrose feeding mM),14,334,1.14,1.138418430171191,1.58e-03
+5B-25,Fig. 5B,B15,25 (Sucrose feeding mM),15,335,0.41,0.4053509494147348,4.65e-03
+5B-25,Fig. 5B,B16,25 (Sucrose feeding mM),16,336,1.01,1.0109442723000686,-9.44e-04
+5B-25,Fig. 5B,B17,25 (Sucrose feeding mM),17,337,2.33,2.3338529142744555,-3.85e-03
+5B-25,Fig. 5B,B18,25 (Sucrose feeding mM),18,338,1.05,1.0501081784123518,-1.08e-04
+5B-25,Fig. 5B,B19,25 (Sucrose feeding mM),19,339,0.63,0.6275522759525303,2.45e-03
+5B-25,Fig. 5B,B20,25 (Sucrose feeding mM),20,340,1.16,1.162183953142875,-2.18e-03
+5B-25,Fig. 5B,B21,25 (Sucrose feeding mM),21,341,1.43,1.4310991269005084,-1.10e-03
+5B-25,Fig. 5B,B22,25 (Sucrose feeding mM),22,342,1.87,1.8687272302601794,1.27e-03
+5B-25,Fig. 5B,B23,25 (Sucrose feeding mM),23,343,2,2.0007719144547087,-7.72e-04
+5B-25,Fig. 5B,B24,25 (Sucrose feeding mM),24,344,1.27,1.2703656788625441,-3.66e-04
+5B-25,Fig. 5B,B25,25 (Sucrose feeding mM),25,345,2.02,2.015202671960168,4.80e-03
+5B-25,Fig. 5B,B26,25 (Sucrose feeding mM),26,346,0.67,0.6650180365405965,4.98e-03
+5B-25,Fig. 5B,B27,25 (Sucrose feeding mM),27,348,0.87,0.869821602129325,1.78e-04
+5B-25,Fig. 5B,B28,25 (Sucrose feeding mM),28,349,0.84,0.8389011573448271,1.10e-03
+5B-25,Fig. 5B,B29,25 (Sucrose feeding mM),29,351,1.59,1.5937302298786729,-3.73e-03
+5B-25,Fig. 5B,B30,25 (Sucrose feeding mM),30,352,0.65,0.6513574024043335,-1.36e-03
+5B-25,Fig. 5B,B31,25 (Sucrose feeding mM),31,353,1.04,1.0417622096402843,-1.76e-03
+5B-25,Fig. 5B,B32,25 (Sucrose feeding mM),32,355,1.58,1.583266941307821,-3.27e-03
+5B-25,Fig. 5B,B33,25 (Sucrose feeding mM),33,356,2.52,2.523858912148836,-3.86e-03
+5B-25,Fig. 5B,B34,25 (Sucrose feeding mM),34,357,0.59,0.5853460228431692,4.65e-03
+5B-25,Fig. 5B,B35,25 (Sucrose feeding mM),35,358,1.12,1.121208762268649,-1.21e-03
+5B-25,Fig. 5B,B36,25 (Sucrose feeding mM),36,359,2.56,2.5640991454831936,-4.10e-03
+5B-25,Fig. 5B,B37,25 (Sucrose feeding mM),37,360,1.85,1.8536714325454087,-3.67e-03
+5B-25,Fig. 5B,B38,25 (Sucrose feeding mM),38,361,2.54,2.5391415951879335,8.58e-04
+5B-25,Fig. 5B,B39,25 (Sucrose feeding mM),39,362,1.2,1.1963361594476423,3.66e-03
+5B-25,Fig. 5B,B40,25 (Sucrose feeding mM),40,363,1.09,1.0934179657548553,-3.42e-03
+5B-25,Fig. 5B,B41,25 (Sucrose feeding mM),41,364,0.84,0.8432578399746172,-3.26e-03
+5B-25,Fig. 5B,B42,25 (Sucrose feeding mM),42,365,2.2,2.204201592398282,-4.20e-03
+5B-25,Fig. 5B,B43,25 (Sucrose feeding mM),43,366,0.3,0.29991302736690817,8.70e-05
+5B-25,Fig. 5B,B44,25 (Sucrose feeding mM),44,367,1.42,1.4151199506785126,4.88e-03
+5B-25,Fig. 5B,B45,25 (Sucrose feeding mM),45,368,1.17,1.1675770267058319,2.42e-03
+5B-25,Fig. 5B,B46,25 (Sucrose feeding mM),46,369,2.78,2.7762892600888147,3.71e-03
+5B-25,Fig. 5B,B47,25 (Sucrose feeding mM),47,370,0.77,0.7743763899732046,-4.38e-03
+5B-25,Fig. 5B,B48,25 (Sucrose feeding mM),48,371,0.14,0.14349828110427487,-3.50e-03
+5B-25,Fig. 5B,B49,25 (Sucrose feeding mM),49,372,1.36,1.3628422386560028,-2.84e-03
+5B-25,Fig. 5B,B50,25 (Sucrose feeding mM),50,373,1.17,1.1722459127642346,-2.25e-03
+5B-25,Fig. 5B,B51,25 (Sucrose feeding mM),51,374,0.61,0.6126124527462582,-2.61e-03
+5B-25,Fig. 5B,B52,25 (Sucrose feeding mM),52,375,1.29,1.2926037617709092,-2.60e-03
+5B-25,Fig. 5B,B53,25 (Sucrose feeding mM),53,376,1.01,1.0071326773058427,2.87e-03
+5B-25,Fig. 5B,B54,25 (Sucrose feeding mM),54,377,0.72,0.7248689511123778,-4.87e-03
+5B-25,Fig. 5B,B55,25 (Sucrose feeding mM),55,378,1.55,1.5505851522430776,-5.85e-04
+5B-25,Fig. 5B,B56,25 (Sucrose feeding mM),56,379,0.97,0.967836381595248,2.16e-03
+5B-25,Fig. 5B,B57,25 (Sucrose feeding mM),57,382,0.79,0.7935924795409095,-3.59e-03
+5B-25,Fig. 5B,B58,25 (Sucrose feeding mM),58,383,2.22,2.2179308096098325,2.07e-03
+5B-25,Fig. 5B,B59,25 (Sucrose feeding mM),59,384,1.79,1.7866905659752848,3.31e-03
+5B-25,Fig. 5B,B60,25 (Sucrose feeding mM),60,385,2.05,2.050537506312295,-5.38e-04
+5B-25,Fig. 5B,B61,25 (Sucrose feeding mM),61,386,1.89,1.8877538099129563,2.25e-03
+5B-25,Fig. 5B,B62,25 (Sucrose feeding mM),62,387,1.42,1.4210348168129014,-1.03e-03
+5B-25,Fig. 5B,B63,25 (Sucrose feeding mM),63,388,0.15,0.1450561605985754,4.94e-03
+5B-25,Fig. 5B,B64,25 (Sucrose feeding mM),64,389,1.34,1.3438988510163938,-3.90e-03
+5B-25,Fig. 5B,B65,25 (Sucrose feeding mM),65,390,2.32,2.3180596632406667,1.94e-03
+5B-25,Fig. 5B,B66,25 (Sucrose feeding mM),66,392,0.65,0.6530534009885426,-3.05e-03
+5B-25,Fig. 5B,B67,25 (Sucrose feeding mM),67,393,1.97,1.9717252485263348,-1.73e-03
+5B-25,Fig. 5B,B68,25 (Sucrose feeding mM),68,394,1.57,1.5701215136117048,-1.22e-04
+5B-25,Fig. 5B,B69,25 (Sucrose feeding mM),69,395,1.75,1.7525760824603978,-2.58e-03
+5B-25,Fig. 5B,B70,25 (Sucrose feeding mM),70,396,1.52,1.5199696540992569,3.03e-05
+5B-25,Fig. 5B,B71,25 (Sucrose feeding mM),71,397,1.58,1.5771831809606858,2.82e-03
+5B-25,Fig. 5B,B72,25 (Sucrose feeding mM),72,398,1.21,1.2102501856877708,-2.50e-04
+5B-25,Fig. 5B,B73,25 (Sucrose feeding mM),73,399,0.56,0.5584576050078346,1.54e-03
+5B-25,Fig. 5B,B74,25 (Sucrose feeding mM),74,400,0.34,0.34122943646264137,-1.23e-03
+5B-25,Fig. 5B,B75,25 (Sucrose feeding mM),75,401,1.23,1.2253070076911563,4.69e-03
+5B-25,Fig. 5B,B76,25 (Sucrose feeding mM),76,402,0.91,0.9050248205000271,4.98e-03
+5B-25,Fig. 5B,B77,25 (Sucrose feeding mM),77,403,0.57,0.5704449140759666,-4.45e-04
+5B-25,Fig. 5B,B78,25 (Sucrose feeding mM),78,404,1.49,1.4922089222405932,-2.21e-03
+5B-50,Fig. 5B,C4,50 (Sucrose feeding mM),4,405,1,0.9990000000000001,1.00e-03
+5B-50,Fig. 5B,C5,50 (Sucrose feeding mM),5,406,1.82,1.818,2.00e-03
+5B-50,Fig. 5B,C6,50 (Sucrose feeding mM),6,407,0.19,0.189,1.00e-03
+5B-50,Fig. 5B,C7,50 (Sucrose feeding mM),7,408,0.58,0.5760000000000001,4.00e-03
+5B-50,Fig. 5B,C8,50 (Sucrose feeding mM),8,409,0.86,0.855,5.00e-03
+5B-50,Fig. 5B,C9,50 (Sucrose feeding mM),9,411,0.72,0.7200000000000001,-1.11e-16
+5B-50,Fig. 5B,C10,50 (Sucrose feeding mM),10,412,0.45,0.45,0
+5B-50,Fig. 5B,C11,50 (Sucrose feeding mM),11,414,0.72,0.7200000000000001,-1.11e-16
+5B-50,Fig. 5B,C12,50 (Sucrose feeding mM),12,415,0.57,0.5670000000000001,3.00e-03
+5B-50,Fig. 5B,C13,50 (Sucrose feeding mM),13,416,1.61,1.611,-1.00e-03
+5B-50,Fig. 5B,C14,50 (Sucrose feeding mM),14,417,0.52,0.522,-2.00e-03
+5B-50,Fig. 5B,C15,50 (Sucrose feeding mM),15,418,1.25,1.251,-1.00e-03
+5B-50,Fig. 5B,C16,50 (Sucrose feeding mM),16,419,0.99,0.9900000000000001,-1.11e-16
+5B-50,Fig. 5B,C17,50 (Sucrose feeding mM),17,420,0.12,0.117,3.00e-03
+5B-50,Fig. 5B,C18,50 (Sucrose feeding mM),18,421,1.13,1.1340000000000001,-4.00e-03
+5B-50,Fig. 5B,C19,50 (Sucrose feeding mM),19,422,0.84,0.8370000000000001,3.00e-03
+5B-50,Fig. 5B,C20,50 (Sucrose feeding mM),20,423,1.01,1.0080000000000002,2.00e-03
+5B-50,Fig. 5B,C21,50 (Sucrose feeding mM),21,424,1.31,1.314,-4.00e-03
+5B-50,Fig. 5B,C22,50 (Sucrose feeding mM),22,425,0.97,0.9720000000000001,-2.00e-03
+5B-50,Fig. 5B,C23,50 (Sucrose feeding mM),23,426,1.9,1.899,1.00e-03
+5B-50,Fig. 5B,C24,50 (Sucrose feeding mM),24,427,0.97,0.9720000000000001,-2.00e-03
+5B-50,Fig. 5B,C25,50 (Sucrose feeding mM),25,428,0.11,0.108,2.00e-03
+5B-50,Fig. 5B,C26,50 (Sucrose feeding mM),26,429,1.37,1.368,2.00e-03
+5B-50,Fig. 5B,C27,50 (Sucrose feeding mM),27,430,0.13,0.12600000000000003,4.00e-03
+5B-50,Fig. 5B,C28,50 (Sucrose feeding mM),28,432,0.39,0.387,3.00e-03
+5B-50,Fig. 5B,C29,50 (Sucrose feeding mM),29,433,0.43,0.432,-2.00e-03
+5B-50,Fig. 5B,C30,50 (Sucrose feeding mM),30,434,0.51,0.513,-3.00e-03
+5B-50,Fig. 5B,C31,50 (Sucrose feeding mM),31,435,1.91,1.9080000000000001,2.00e-03
+5B-50,Fig. 5B,C32,50 (Sucrose feeding mM),32,436,1.93,1.9260000000000002,4.00e-03
+5B-50,Fig. 5B,C33,50 (Sucrose feeding mM),33,437,1.36,1.359,1.00e-03
+5B-50,Fig. 5B,C34,50 (Sucrose feeding mM),34,438,0.1,0.099,1.00e-03
+5B-50,Fig. 5B,C35,50 (Sucrose feeding mM),35,439,0.92,0.918,2.00e-03
+5B-50,Fig. 5B,C36,50 (Sucrose feeding mM),36,440,1.21,1.2060000000000002,4.00e-03
+5B-50,Fig. 5B,C37,50 (Sucrose feeding mM),37,441,0.81,0.81,0
+5B-50,Fig. 5B,C38,50 (Sucrose feeding mM),38,442,1.01,1.0080000000000002,2.00e-03
+5B-50,Fig. 5B,C39,50 (Sucrose feeding mM),39,443,0.31,0.30600000000000005,4.00e-03
+5B-50,Fig. 5B,C40,50 (Sucrose feeding mM),40,445,1.79,1.791,-1.00e-03
+5B-50,Fig. 5B,C41,50 (Sucrose feeding mM),41,446,1.07,1.071,-1.00e-03
+5B-50,Fig. 5B,C42,50 (Sucrose feeding mM),42,447,0.64,0.639,1.00e-03
+5B-50,Fig. 5B,C43,50 (Sucrose feeding mM),43,448,1.11,1.107,3.00e-03
+5B-50,Fig. 5B,C44,50 (Sucrose feeding mM),44,449,2.2,2.196,4.00e-03
+5B-50,Fig. 5B,C45,50 (Sucrose feeding mM),45,450,1.13,1.125,5.00e-03
+5B-50,Fig. 5B,C46,50 (Sucrose feeding mM),46,451,1.79,1.791,-1.00e-03
+5B-50,Fig. 5B,C47,50 (Sucrose feeding mM),47,452,1.76,1.764,-4.00e-03
+5B-50,Fig. 5B,C48,50 (Sucrose feeding mM),48,453,0.64,0.639,1.00e-03
+5B-50,Fig. 5B,C49,50 (Sucrose feeding mM),49,454,1.38,1.377,3.00e-03
+5B-50,Fig. 5B,C50,50 (Sucrose feeding mM),50,455,0.49,0.48600000000000004,4.00e-03
+5B-50,Fig. 5B,C51,50 (Sucrose feeding mM),51,457,0.14,0.14400000000000002,-4.00e-03
+5B-50,Fig. 5B,C52,50 (Sucrose feeding mM),52,458,0.81,0.81,0
+5B-50,Fig. 5B,C53,50 (Sucrose feeding mM),53,459,2.03,2.034,-4.00e-03
+5B-50,Fig. 5B,C54,50 (Sucrose feeding mM),54,460,0.96,0.9630000000000001,-3.00e-03
+5B-50,Fig. 5B,C55,50 (Sucrose feeding mM),55,461,0.4,0.396,4.00e-03
+5B-50,Fig. 5B,C56,50 (Sucrose feeding mM),56,462,1.04,1.044,-4.00e-03
+5B-50,Fig. 5B,C57,50 (Sucrose feeding mM),57,463,1.34,1.341,-1.00e-03
+5B-50,Fig. 5B,C58,50 (Sucrose feeding mM),58,465,0.23,0.234,-4.00e-03
+5B-50,Fig. 5B,C59,50 (Sucrose feeding mM),59,467,0.1,0.099,1.00e-03
+5B-50,Fig. 5B,C60,50 (Sucrose feeding mM),60,468,0.34,0.342,-2.00e-03
+5B-50,Fig. 5B,C61,50 (Sucrose feeding mM),61,469,0.72,0.7200000000000001,-1.11e-16
+5B-50,Fig. 5B,C62,50 (Sucrose feeding mM),62,470,1.79,1.791,-1.00e-03
+5B-50,Fig. 5B,C63,50 (Sucrose feeding mM),63,471,1.46,1.4580000000000002,2.00e-03
+5B-50,Fig. 5B,C64,50 (Sucrose feeding mM),64,472,1.07,1.071,-1.00e-03
+5B-50,Fig. 5B,C65,50 (Sucrose feeding mM),65,473,0.54,0.54,0
+5B-50,Fig. 5B,C66,50 (Sucrose feeding mM),66,474,0.87,0.873,-3.00e-03
+5B-50,Fig. 5B,C67,50 (Sucrose feeding mM),67,475,1.24,1.242,-2.00e-03
+5B-50,Fig. 5B,C68,50 (Sucrose feeding mM),68,476,0.59,0.5850000000000001,5.00e-03
+5B-50,Fig. 5B,C69,50 (Sucrose feeding mM),69,477,1.57,1.566,4.00e-03
+5B-50,Fig. 5B,C70,50 (Sucrose feeding mM),70,478,1.59,1.593,-3.00e-03
+5B-50,Fig. 5B,C71,50 (Sucrose feeding mM),71,479,0.16,0.162,-2.00e-03
+5B-50,Fig. 5B,C72,50 (Sucrose feeding mM),72,480,0.43,0.432,-2.00e-03
+5B-50,Fig. 5B,C73,50 (Sucrose feeding mM),73,481,1.66,1.6560000000000001,4.00e-03
+5B-50,Fig. 5B,C74,50 (Sucrose feeding mM),74,483,1.16,1.161,-1.00e-03
+5B-50,Fig. 5B,C75,50 (Sucrose feeding mM),75,484,1.04,1.044,-4.00e-03
+S12-G25,Fig. S12,B4,25 (Glucose feeding mM),4,485,3.54,3.537130838500171,2.87e-03
+S12-G25,Fig. S12,B5,25 (Glucose feeding mM),5,487,0.71,0.7114429390031675,-1.44e-03
+S12-G25,Fig. S12,B6,25 (Glucose feeding mM),6,488,1.77,1.7718200680553189,-1.82e-03
+S12-G25,Fig. S12,B7,25 (Glucose feeding mM),7,489,2.47,2.4720285567699727,-2.03e-03
+S12-G25,Fig. S12,B8,25 (Glucose feeding mM),8,490,1.89,1.8877809586883458,2.22e-03
+S12-G25,Fig. S12,B9,25 (Glucose feeding mM),9,491,0.3,0.3001420951113667,-1.42e-04
+S12-G25,Fig. S12,B10,25 (Glucose feeding mM),10,492,2.87,2.8675717184174747,2.43e-03
+S12-G25,Fig. S12,B11,25 (Glucose feeding mM),11,494,0.52,0.5208887384667393,-8.89e-04
+S12-G25,Fig. S12,B12,25 (Glucose feeding mM),12,495,1.27,1.2698017265706665,1.98e-04
+S12-G25,Fig. S12,B13,25 (Glucose feeding mM),13,496,2.86,2.8579108362346224,2.09e-03
+S12-G25,Fig. S12,B14,25 (Glucose feeding mM),14,497,1.65,1.6544216111367538,-4.42e-03
+S12-G25,Fig. S12,B15,25 (Glucose feeding mM),15,498,1.81,1.8112772360050378,-1.28e-03
+S12-G25,Fig. S12,B16,25 (Glucose feeding mM),16,499,2.51,2.509654316315772,3.46e-04
+S12-G25,Fig. S12,B17,25 (Glucose feeding mM),17,500,1.99,1.989345977820189,6.54e-04
+S12-G25,Fig. S12,B18,25 (Glucose feeding mM),18,501,0.44,0.4426834868250136,-2.68e-03
+S12-G25,Fig. S12,B19,25 (Glucose feeding mM),19,502,1.8,1.7968083526460776,3.19e-03
+S12-G25,Fig. S12,B20,25 (Glucose feeding mM),20,503,1.22,1.2235460051953553,-3.55e-03
+S12-G25,Fig. S12,B21,25 (Glucose feeding mM),21,504,2.55,2.5478255267718333,2.17e-03
+S12-G25,Fig. S12,B22,25 (Glucose feeding mM),22,505,1.13,1.1295887242779175,4.11e-04
+S12-G25,Fig. S12,B23,25 (Glucose feeding mM),23,506,0.23,0.2310250844217725,-1.03e-03
+S12-G25,Fig. S12,B24,25 (Glucose feeding mM),24,507,1.64,1.6442840600266355,-4.28e-03
+S12-G25,Fig. S12,B25,25 (Glucose feeding mM),25,508,1.55,1.5481525626488946,1.85e-03
+S12-G25,Fig. S12,B26,25 (Glucose feeding mM),26,509,1.29,1.287661556658736,2.34e-03
+S12-G25,Fig. S12,B27,25 (Glucose feeding mM),27,510,0.56,0.5604147745179424,-4.15e-04
+S12-G25,Fig. S12,B28,25 (Glucose feeding mM),28,511,0.71,0.712759733745212,-2.76e-03
+S12-G25,Fig. S12,B29,25 (Glucose feeding mM),29,512,1.29,1.291161998456702,-1.16e-03
+S12-G25,Fig. S12,B30,25 (Glucose feeding mM),30,513,2.03,2.0266771022030303,3.32e-03
+S12-G25,Fig. S12,B31,25 (Glucose feeding mM),31,514,1.04,1.0448796002664578,-4.88e-03
+S12-G25,Fig. S12,B32,25 (Glucose feeding mM),32,515,0.69,0.6899853694702238,1.46e-05
+S12-G25,Fig. S12,B33,25 (Glucose feeding mM),33,517,1.65,1.6459748855784528,4.03e-03
+S12-G25,Fig. S12,B34,25 (Glucose feeding mM),34,518,1.6,1.599138227499379,8.62e-04
+S12-G25,Fig. S12,B35,25 (Glucose feeding mM),35,519,2.22,2.216433602076779,3.57e-03
+S12-G25,Fig. S12,B36,25 (Glucose feeding mM),36,520,2.33,2.3267058496174884,3.29e-03
+S12-G25,Fig. S12,B37,25 (Glucose feeding mM),37,521,1.2,1.1998607535937686,1.39e-04
+S12-G25,Fig. S12,B38,25 (Glucose feeding mM),38,522,2.21,2.2089596083475183,1.04e-03
+S12-G25,Fig. S12,B39,25 (Glucose feeding mM),39,523,1.3,1.3009194832891453,-9.19e-04
+S12-G25,Fig. S12,B40,25 (Glucose feeding mM),40,524,0.83,0.8265129470200937,3.49e-03
+S12-G25,Fig. S12,B41,25 (Glucose feeding mM),41,525,0.71,0.7062623821801726,3.74e-03
+S12-G25,Fig. S12,B42,25 (Glucose feeding mM),42,526,1.06,1.057141229714795,2.86e-03
+S12-G25,Fig. S12,B43,25 (Glucose feeding mM),43,527,1.46,1.4592356101189499,7.64e-04
+S12-G25,Fig. S12,B44,25 (Glucose feeding mM),44,528,1.28,1.280819017472222,-8.19e-04
+S12-G25,Fig. S12,B45,25 (Glucose feeding mM),45,529,1.44,1.440614453409523,-6.14e-04
+S12-G25,Fig. S12,B46,25 (Glucose feeding mM),46,530,1.44,1.439259870275957,7.40e-04
+S12-G25,Fig. S12,B47,25 (Glucose feeding mM),47,531,1.8,1.8002195492585829,-2.20e-04
+S12-G25,Fig. S12,B48,25 (Glucose feeding mM),48,532,1.11,1.1087727575771056,1.23e-03
+S12-G25,Fig. S12,B49,25 (Glucose feeding mM),49,533,2.44,2.44474322055221,-4.74e-03
+S12-G25,Fig. S12,B50,25 (Glucose feeding mM),50,534,1.61,1.6063857205357503,3.61e-03
+S12-G25,Fig. S12,B51,25 (Glucose feeding mM),51,535,0.46,0.464524904475644,-4.52e-03
+S12-G25,Fig. S12,B52,25 (Glucose feeding mM),52,536,1.11,1.1063451370605737,3.65e-03
+S12-G25,Fig. S12,B53,25 (Glucose feeding mM),53,537,1.66,1.6611181353745832,-1.12e-03
+S12-G25,Fig. S12,B54,25 (Glucose feeding mM),54,538,1.01,1.01226126753956,-2.26e-03
+S12-G25,Fig. S12,B55,25 (Glucose feeding mM),55,539,1.54,1.541496534630802,-1.50e-03
+S12-G25,Fig. S12,B56,25 (Glucose feeding mM),56,540,1.6,1.604077102581797,-4.08e-03
+S12-G25,Fig. S12,B57,25 (Glucose feeding mM),57,541,2.21,2.21243437810352,-2.43e-03
+S12-G25,Fig. S12,B58,25 (Glucose feeding mM),58,542,0.84,0.8438128624868468,-3.81e-03
+S12-G25,Fig. S12,B59,25 (Glucose feeding mM),59,543,1.29,1.2881833963704081,1.82e-03
+S12-G25,Fig. S12,B60,25 (Glucose feeding mM),60,544,0.9,0.9026152812944863,-2.62e-03
+S12-G25,Fig. S12,B61,25 (Glucose feeding mM),61,545,0.51,0.511006991165701,-1.01e-03
+S12-G25,Fig. S12,B62,25 (Glucose feeding mM),62,547,1.44,1.4368703386273234,3.13e-03
+S12-G25,Fig. S12,B63,25 (Glucose feeding mM),63,548,1.72,1.7210956576369112,-1.10e-03
+S12-G25,Fig. S12,B64,25 (Glucose feeding mM),64,549,1.75,1.7474107118529532,2.59e-03
+S12-G25,Fig. S12,B65,25 (Glucose feeding mM),65,550,0.33,0.3270050277765435,2.99e-03
+S12-G25,Fig. S12,B66,25 (Glucose feeding mM),66,551,0.51,0.5092255026216909,7.74e-04
+S12-G25,Fig. S12,B67,25 (Glucose feeding mM),67,552,0.5,0.5011920636137026,-1.19e-03
+S12-G25,Fig. S12,B68,25 (Glucose feeding mM),68,553,0.82,0.8179299502793795,2.07e-03
+S12-G25,Fig. S12,B69,25 (Glucose feeding mM),69,554,1.42,1.4191384727064904,8.62e-04
+S12-G25,Fig. S12,B70,25 (Glucose feeding mM),70,555,1.72,1.7161383990801866,3.86e-03
+S12-G25,Fig. S12,B71,25 (Glucose feeding mM),71,556,0.73,0.72947714449253,5.23e-04
+S12-G25,Fig. S12,B72,25 (Glucose feeding mM),72,558,1.97,1.9676764371957818,2.32e-03
+S12-G25,Fig. S12,B73,25 (Glucose feeding mM),73,559,1.73,1.7306993394294108,-6.99e-04
+S12-G25,Fig. S12,B74,25 (Glucose feeding mM),74,560,0.81,0.8093905096148157,6.09e-04
+S12-G25,Fig. S12,B75,25 (Glucose feeding mM),75,561,0.55,0.5484370609711473,1.56e-03
+S12-G25,Fig. S12,B76,25 (Glucose feeding mM),76,562,1.09,1.0900061622401844,-6.16e-06
+S12-G25,Fig. S12,B77,25 (Glucose feeding mM),77,563,1.38,1.3756745939617996,4.33e-03
+S12-G25,Fig. S12,B78,25 (Glucose feeding mM),78,564,1.81,1.806240534511372,3.76e-03
+S12-G25,Fig. S12,B79,25 (Glucose feeding mM),79,565,2.27,2.2730665672519863,-3.07e-03
+S12-G50,Fig. S12,C4,50 (Glucose feeding mM),4,566,0.61,0.6057816211351175,4.22e-03
+S12-G50,Fig. S12,C5,50 (Glucose feeding mM),5,567,1.4,1.4035059912504486,-3.51e-03
+S12-G50,Fig. S12,C6,50 (Glucose feeding mM),6,568,2.13,2.1339232235916956,-3.92e-03
+S12-G50,Fig. S12,C7,50 (Glucose feeding mM),7,569,0.57,0.5690604913186421,9.40e-04
+S12-G50,Fig. S12,C8,50 (Glucose feeding mM),8,570,1.04,1.0440656109470043,-4.07e-03
+S12-G50,Fig. S12,C9,50 (Glucose feeding mM),9,572,1.4,1.4011955750801117,-1.20e-03
+S12-G50,Fig. S12,C10,50 (Glucose feeding mM),10,573,0.75,0.7511657663732008,-1.17e-03
+S12-G50,Fig. S12,C11,50 (Glucose feeding mM),11,574,0.55,0.5525436504327372,-2.54e-03
+S12-G50,Fig. S12,C12,50 (Glucose feeding mM),12,575,0.65,0.6540157715702736,-4.02e-03
+S12-G50,Fig. S12,C13,50 (Glucose feeding mM),13,576,1.51,1.5111523615160596,-1.15e-03
+S12-G50,Fig. S12,C14,50 (Glucose feeding mM),14,578,0.9,0.9021423700553381,-2.14e-03
+S12-G50,Fig. S12,C15,50 (Glucose feeding mM),15,579,0.49,0.49039763855681795,-3.98e-04
+S12-G50,Fig. S12,C16,50 (Glucose feeding mM),16,580,0.53,0.5265166801873772,3.48e-03
+S12-G50,Fig. S12,C17,50 (Glucose feeding mM),17,581,1.53,1.532244239094155,-2.24e-03
+S12-G50,Fig. S12,C18,50 (Glucose feeding mM),18,582,1.45,1.446227988723176,3.77e-03
+S12-G50,Fig. S12,C19,50 (Glucose feeding mM),19,583,1.13,1.1250857506271132,4.91e-03
+S12-G50,Fig. S12,C20,50 (Glucose feeding mM),20,584,1.58,1.576262079620242,3.74e-03
+S12-G50,Fig. S12,C21,50 (Glucose feeding mM),21,585,0.78,0.7785265710863088,1.47e-03
+S12-G50,Fig. S12,C22,50 (Glucose feeding mM),22,587,2.01,2.008094896418697,1.91e-03
+S12-G50,Fig. S12,C23,50 (Glucose feeding mM),23,588,1.04,1.0385149016141237,1.49e-03
+S12-G50,Fig. S12,C24,50 (Glucose feeding mM),24,589,0.94,0.9444378622495625,-4.44e-03
+S12-G50,Fig. S12,C25,50 (Glucose feeding mM),25,590,1.31,1.3102625505630057,-2.63e-04
+S12-G50,Fig. S12,C26,50 (Glucose feeding mM),26,591,1.74,1.7361525560890767,3.85e-03
+S12-G50,Fig. S12,C27,50 (Glucose feeding mM),27,592,1.5,1.4982608763416194,1.74e-03
+S12-G50,Fig. S12,C28,50 (Glucose feeding mM),28,593,1.85,1.8490857799757174,9.14e-04
+S12-G50,Fig. S12,C29,50 (Glucose feeding mM),29,594,1.23,1.2322942149883411,-2.29e-03
+S12-G50,Fig. S12,C30,50 (Glucose feeding mM),30,595,0.85,0.8470000498362222,3.00e-03
+S12-G50,Fig. S12,C31,50 (Glucose feeding mM),31,596,0.99,0.9896854141511069,3.15e-04
+S12-G50,Fig. S12,C32,50 (Glucose feeding mM),32,597,1.78,1.7760411850521096,3.96e-03
+S12-G50,Fig. S12,C33,50 (Glucose feeding mM),33,598,0.61,0.6055118427096727,4.49e-03
+S12-G50,Fig. S12,C34,50 (Glucose feeding mM),34,599,0.53,0.5324729330231628,-2.47e-03
+S12-G50,Fig. S12,C35,50 (Glucose feeding mM),35,600,1.42,1.4194351011178028,5.65e-04
+S12-G50,Fig. S12,C36,50 (Glucose feeding mM),36,601,1.63,1.6287313152033198,1.27e-03
+S12-G50,Fig. S12,C37,50 (Glucose feeding mM),37,603,1.75,1.7492890392096272,7.11e-04
+S12-G50,Fig. S12,C38,50 (Glucose feeding mM),38,604,1.21,1.208347594682016,1.65e-03
+S12-G50,Fig. S12,C39,50 (Glucose feeding mM),39,605,1.07,1.0731212984910274,-3.12e-03
+S12-G50,Fig. S12,C40,50 (Glucose feeding mM),40,606,1.97,1.974868081736469,-4.87e-03
+S12-G50,Fig. S12,C41,50 (Glucose feeding mM),41,607,2.24,2.2355764096917836,4.42e-03
+S12-G50,Fig. S12,C42,50 (Glucose feeding mM),42,608,0.4,0.39682039130011093,3.18e-03
+S12-G50,Fig. S12,C43,50 (Glucose feeding mM),43,609,1.91,1.9081580635597968,1.84e-03
+S12-G50,Fig. S12,C44,50 (Glucose feeding mM),44,610,0.76,0.7575515635175828,2.45e-03
+S12-G50,Fig. S12,C45,50 (Glucose feeding mM),45,611,1.29,1.2926529236633626,-2.65e-03
+S12-G50,Fig. S12,C46,50 (Glucose feeding mM),46,612,1.54,1.5366482453077268,3.35e-03
+S12-G50,Fig. S12,C47,50 (Glucose feeding mM),47,613,1.29,1.2932243393092249,-3.22e-03
+S12-G50,Fig. S12,C48,50 (Glucose feeding mM),48,614,0.18,0.17599487637026434,4.01e-03
+S12-G50,Fig. S12,C49,50 (Glucose feeding mM),49,615,0.85,0.8455187536676813,4.48e-03
+S12-G50,Fig. S12,C50,50 (Glucose feeding mM),50,616,2.28,2.2777642661362814,2.24e-03
+S12-G50,Fig. S12,C51,50 (Glucose feeding mM),51,617,1.32,1.3209555328711038,-9.56e-04
+S12-G50,Fig. S12,C52,50 (Glucose feeding mM),52,618,0.61,0.6149232531442254,-4.92e-03
+S12-G50,Fig. S12,C53,50 (Glucose feeding mM),53,619,0.74,0.7408499072842742,-8.50e-04
+S12-G50,Fig. S12,C54,50 (Glucose feeding mM),54,620,1.94,1.9402962605747238,-2.96e-04
+S12-G50,Fig. S12,C55,50 (Glucose feeding mM),55,621,1.44,1.442258442905757,-2.26e-03
+S12-G50,Fig. S12,C56,50 (Glucose feeding mM),56,622,0.57,0.5719694206044139,-1.97e-03
+S12-G50,Fig. S12,C57,50 (Glucose feeding mM),57,623,1.2,1.2043856478789412,-4.39e-03
+S12-G50,Fig. S12,C58,50 (Glucose feeding mM),58,624,1.62,1.6176693563530111,2.33e-03
+S12-G50,Fig. S12,C59,50 (Glucose feeding mM),59,625,2.41,2.405786265560807,4.21e-03
+S12-G50,Fig. S12,C60,50 (Glucose feeding mM),60,626,0.58,0.5827753616134582,-2.78e-03
+S12-G50,Fig. S12,C61,50 (Glucose feeding mM),61,627,0.93,0.9340378313831926,-4.04e-03
+S12-G50,Fig. S12,C62,50 (Glucose feeding mM),62,628,1.9,1.8972770111116337,2.72e-03
+S12-G50,Fig. S12,C63,50 (Glucose feeding mM),63,629,0.88,0.8786153749393113,1.38e-03
+S12-G50,Fig. S12,C64,50 (Glucose feeding mM),64,630,2.22,2.2221860223487973,-2.19e-03
+S12-G50,Fig. S12,C65,50 (Glucose feeding mM),65,631,1.93,1.9302723238652466,-2.72e-04
+S12-G50,Fig. S12,C66,50 (Glucose feeding mM),66,633,1.5,1.4967704433591769,3.23e-03
+S12-G50,Fig. S12,C67,50 (Glucose feeding mM),67,634,0.21,0.20658595167033256,3.41e-03
+S12-G50,Fig. S12,C68,50 (Glucose feeding mM),68,635,0.17,0.1747152803305223,-4.72e-03
+S12-G50,Fig. S12,C69,50 (Glucose feeding mM),69,636,1.25,1.2492946805034821,7.05e-04
+S12-G50,Fig. S12,C70,50 (Glucose feeding mM),70,637,1.24,1.2396887553861902,3.11e-04
+S12-G50,Fig. S12,C71,50 (Glucose feeding mM),71,638,1.18,1.1771042759140888,2.90e-03
+S12-G50,Fig. S12,C72,50 (Glucose feeding mM),72,639,2.08,2.084996856846462,-5.00e-03
+S12-G50,Fig. S12,C73,50 (Glucose feeding mM),73,640,1.41,1.4064915200111672,3.51e-03
+S12-G50,Fig. S12,C74,50 (Glucose feeding mM),74,641,0.73,0.7288392256468578,1.16e-03
+S12-G50,Fig. S12,C75,50 (Glucose feeding mM),75,642,1.28,1.2837118040436692,-3.71e-03
+S12-G50,Fig. S12,C76,50 (Glucose feeding mM),76,643,0.84,0.839922443706094,7.76e-05
+S12-G50,Fig. S12,C77,50 (Glucose feeding mM),77,644,1.15,1.152321898293424,-2.32e-03
+S12-G50,Fig. S12,C78,50 (Glucose feeding mM),78,645,0.4,0.39639166171428,3.61e-03
+S12-F25,Fig. S12,F4,25 (Fructose feeding mM),4,646,1.12,1.1193288639095815,6.71e-04
+S12-F25,Fig. S12,F5,25 (Fructose feeding mM),5,647,1.27,1.272055474294306,-2.06e-03
+S12-F25,Fig. S12,F6,25 (Fructose feeding mM),6,648,0.71,0.7087795590278023,1.22e-03
+S12-F25,Fig. S12,F7,25 (Fructose feeding mM),7,649,1.23,1.2288614369892057,1.14e-03
+S12-F25,Fig. S12,F8,25 (Fructose feeding mM),8,650,0.75,0.745862154581065,4.14e-03
+S12-F25,Fig. S12,F9,25 (Fructose feeding mM),9,651,0.75,0.7491944983734902,8.06e-04
+S12-F25,Fig. S12,F10,25 (Fructose feeding mM),10,652,1.06,1.0568928224535397,3.11e-03
+S12-F25,Fig. S12,F11,25 (Fructose feeding mM),11,653,1.54,1.5435886423631147,-3.59e-03
+S12-F25,Fig. S12,F12,25 (Fructose feeding mM),12,654,1.06,1.056264108910629,3.74e-03
+S12-F25,Fig. S12,F13,25 (Fructose feeding mM),13,655,1.33,1.3334839267476788,-3.48e-03
+S12-F25,Fig. S12,F14,25 (Fructose feeding mM),14,656,1.88,1.8790169348627865,9.83e-04
+S12-F25,Fig. S12,F15,25 (Fructose feeding mM),15,657,1,1.0003172455070515,-3.17e-04
+S12-F25,Fig. S12,F16,25 (Fructose feeding mM),16,658,1.13,1.1274665120207636,2.53e-03
+S12-F25,Fig. S12,F17,25 (Fructose feeding mM),17,659,1.56,1.5578781788425942,2.12e-03
+S12-F25,Fig. S12,F18,25 (Fructose feeding mM),18,660,0.32,0.3192862849889949,7.14e-04
+S12-F25,Fig. S12,F19,25 (Fructose feeding mM),19,661,1.58,1.580678178269336,-6.78e-04
+S12-F25,Fig. S12,F20,25 (Fructose feeding mM),20,662,0.83,0.8255254893919075,4.47e-03
+S12-F25,Fig. S12,F21,25 (Fructose feeding mM),21,663,0.4,0.40336778125394945,-3.37e-03
+S12-F25,Fig. S12,F22,25 (Fructose feeding mM),22,665,0.7,0.6995152579925805,4.85e-04
+S12-F25,Fig. S12,F23,25 (Fructose feeding mM),23,666,0.38,0.3808584149482651,-8.58e-04
+S12-F25,Fig. S12,F24,25 (Fructose feeding mM),24,667,0.38,0.37508629610637845,4.91e-03
+S12-F25,Fig. S12,F25,25 (Fructose feeding mM),25,668,2.34,2.3391039365673327,8.96e-04
+S12-F25,Fig. S12,F26,25 (Fructose feeding mM),26,669,0.35,0.3514973340600268,-1.50e-03
+S12-F25,Fig. S12,F27,25 (Fructose feeding mM),27,670,1.9,1.8982569422088997,1.74e-03
+S12-F25,Fig. S12,F28,25 (Fructose feeding mM),28,671,1.58,1.5816719489941198,-1.67e-03
+S12-F25,Fig. S12,F29,25 (Fructose feeding mM),29,672,0.58,0.5806476193774156,-6.48e-04
+S12-F25,Fig. S12,F30,25 (Fructose feeding mM),30,673,0.77,0.7721385114830404,-2.14e-03
+S12-F25,Fig. S12,F31,25 (Fructose feeding mM),31,674,0.91,0.9128603410166503,-2.86e-03
+S12-F25,Fig. S12,F32,25 (Fructose feeding mM),32,675,1.33,1.33328655888577,-3.29e-03
+S12-F25,Fig. S12,F33,25 (Fructose feeding mM),33,676,0.96,0.9561725497284634,3.83e-03
+S12-F25,Fig. S12,F34,25 (Fructose feeding mM),34,677,1.78,1.7787932711994916,1.21e-03
+S12-F25,Fig. S12,F35,25 (Fructose feeding mM),35,678,1,0.9951191683880941,4.88e-03
+S12-F25,Fig. S12,F36,25 (Fructose feeding mM),36,680,1.13,1.1326482566576337,-2.65e-03
+S12-F25,Fig. S12,F37,25 (Fructose feeding mM),37,682,1.86,1.8564677946624624,3.53e-03
+S12-F25,Fig. S12,F38,25 (Fructose feeding mM),38,683,0.68,0.6766194629923522,3.38e-03
+S12-F25,Fig. S12,F39,25 (Fructose feeding mM),39,684,0.42,0.41933099500988424,6.69e-04
+S12-F25,Fig. S12,F40,25 (Fructose feeding mM),40,685,0.79,0.785945509290823,4.05e-03
+S12-F25,Fig. S12,F41,25 (Fructose feeding mM),41,686,1.61,1.609661478736435,3.39e-04
+S12-F25,Fig. S12,F42,25 (Fructose feeding mM),42,688,1.38,1.377671754052865,2.33e-03
+S12-F25,Fig. S12,F43,25 (Fructose feeding mM),43,689,0.52,0.5194307636276818,5.69e-04
+S12-F25,Fig. S12,F44,25 (Fructose feeding mM),44,690,1.19,1.194040586373388,-4.04e-03
+S12-F25,Fig. S12,F45,25 (Fructose feeding mM),45,691,1.68,1.6753293377052354,4.67e-03
+S12-F25,Fig. S12,F46,25 (Fructose feeding mM),46,692,1.6,1.5987419566846954,1.26e-03
+S12-F25,Fig. S12,F47,25 (Fructose feeding mM),47,693,2.25,2.2520731627898773,-2.07e-03
+S12-F25,Fig. S12,F48,25 (Fructose feeding mM),48,694,1.29,1.290359780815832,-3.60e-04
+S12-F25,Fig. S12,F49,25 (Fructose feeding mM),49,695,0.71,0.7091719338263675,8.28e-04
+S12-F25,Fig. S12,F50,25 (Fructose feeding mM),50,696,2.71,2.707595051184062,2.40e-03
+S12-F25,Fig. S12,F51,25 (Fructose feeding mM),51,697,0.99,0.9877277032167753,2.27e-03
+S12-F25,Fig. S12,F52,25 (Fructose feeding mM),52,698,1.77,1.7653058438356086,4.69e-03
+S12-F25,Fig. S12,F53,25 (Fructose feeding mM),53,699,1.85,1.8516940262884902,-1.69e-03
+S12-F25,Fig. S12,F54,25 (Fructose feeding mM),54,700,1.52,1.518431468791053,1.57e-03
+S12-F25,Fig. S12,F55,25 (Fructose feeding mM),55,701,2.2,2.1977944830445204,2.21e-03
+S12-F25,Fig. S12,F56,25 (Fructose feeding mM),56,702,1.05,1.053706179241075,-3.71e-03
+S12-F25,Fig. S12,F57,25 (Fructose feeding mM),57,703,0.34,0.3380180546365744,1.98e-03
+S12-F25,Fig. S12,F58,25 (Fructose feeding mM),58,704,0.95,0.9475774959926571,2.42e-03
+S12-F25,Fig. S12,F59,25 (Fructose feeding mM),59,705,0.82,0.8169506903611605,3.05e-03
+S12-F25,Fig. S12,F60,25 (Fructose feeding mM),60,706,1.43,1.429597205260127,4.03e-04
+S12-F25,Fig. S12,F61,25 (Fructose feeding mM),61,707,0.55,0.5466901175344404,3.31e-03
+S12-F25,Fig. S12,F62,25 (Fructose feeding mM),62,708,1.68,1.6765675773601227,3.43e-03
+S12-F25,Fig. S12,F63,25 (Fructose feeding mM),63,709,0.39,0.38528231986954975,4.72e-03
+S12-F25,Fig. S12,F64,25 (Fructose feeding mM),64,710,2.43,2.428814656918343,1.19e-03
+S12-F25,Fig. S12,F65,25 (Fructose feeding mM),65,711,2.21,2.2147461549784353,-4.75e-03
+S12-F25,Fig. S12,F66,25 (Fructose feeding mM),66,712,0.89,0.8858435411522412,4.16e-03
+S12-F25,Fig. S12,F67,25 (Fructose feeding mM),67,713,1.3,1.2980471022513251,1.95e-03
+S12-F25,Fig. S12,F68,25 (Fructose feeding mM),68,714,0.94,0.9384447702756926,1.56e-03
+S12-F25,Fig. S12,F69,25 (Fructose feeding mM),69,715,0.36,0.3554961179333408,4.50e-03
+S12-F25,Fig. S12,F70,25 (Fructose feeding mM),70,717,1.18,1.1824338547140867,-2.43e-03
+S12-F25,Fig. S12,F71,25 (Fructose feeding mM),71,718,1.18,1.1759387199256555,4.06e-03
+S12-F25,Fig. S12,F72,25 (Fructose feeding mM),72,719,2.35,2.349651327331393,3.49e-04
+S12-F25,Fig. S12,F73,25 (Fructose feeding mM),73,721,0.74,0.7364804689783134,3.52e-03
+S12-F25,Fig. S12,F74,25 (Fructose feeding mM),74,722,1.82,1.8160265946170226,3.97e-03
+S12-F25,Fig. S12,F75,25 (Fructose feeding mM),75,723,1.44,1.4396711940011502,3.29e-04
+S12-F25,Fig. S12,F76,25 (Fructose feeding mM),76,724,1.29,1.2852276988666498,4.77e-03
+S12-F25,Fig. S12,F77,25 (Fructose feeding mM),77,725,0.77,0.7654672758417306,4.53e-03
+S12-F25,Fig. S12,F78,25 (Fructose feeding mM),78,726,1.34,1.3406616873018158,-6.62e-04
+S12-F50,Fig. S12,G4,50 (Fructose feeding mM),4,727,0.83,0.8348662563836614,-4.87e-03
+S12-F50,Fig. S12,G5,50 (Fructose feeding mM),5,728,1.08,1.0795627804791585,4.37e-04
+S12-F50,Fig. S12,G6,50 (Fructose feeding mM),6,729,0.6,0.5954495632985273,4.55e-03
+S12-F50,Fig. S12,G7,50 (Fructose feeding mM),7,730,1.83,1.8319954200868316,-2.00e-03
+S12-F50,Fig. S12,G8,50 (Fructose feeding mM),8,731,1.74,1.7419553946850315,-1.96e-03
+S12-F50,Fig. S12,G9,50 (Fructose feeding mM),9,732,1.94,1.9357307476052736,4.27e-03
+S12-F50,Fig. S12,G10,50 (Fructose feeding mM),10,733,0.74,0.7429815802088482,-2.98e-03
+S12-F50,Fig. S12,G11,50 (Fructose feeding mM),11,734,0.79,0.7869643066551235,3.04e-03
+S12-F50,Fig. S12,G12,50 (Fructose feeding mM),12,735,0.75,0.7548042630350007,-4.80e-03
+S12-F50,Fig. S12,G13,50 (Fructose feeding mM),13,736,1.96,1.9619013339096176,-1.90e-03
+S12-F50,Fig. S12,G14,50 (Fructose feeding mM),14,737,0.79,0.7901956556874516,-1.96e-04
+S12-F50,Fig. S12,G15,50 (Fructose feeding mM),15,738,1.07,1.0683446009576625,1.66e-03
+S12-F50,Fig. S12,G16,50 (Fructose feeding mM),16,739,1.27,1.2668316201066052,3.17e-03
+S12-F50,Fig. S12,G17,50 (Fructose feeding mM),17,740,1.47,1.4747487897731482,-4.75e-03
+S12-F50,Fig. S12,G18,50 (Fructose feeding mM),18,741,0.81,0.8126287094360112,-2.63e-03
+S12-F50,Fig. S12,G19,50 (Fructose feeding mM),19,742,2.64,2.642175965034439,-2.18e-03
+S12-F50,Fig. S12,G20,50 (Fructose feeding mM),20,743,0.35,0.35075374113261937,-7.54e-04
+S12-F50,Fig. S12,G21,50 (Fructose feeding mM),21,745,1.03,1.029611865072869,3.88e-04
+S12-F50,Fig. S12,G22,50 (Fructose feeding mM),22,746,2.24,2.23721042900337,2.79e-03
+S12-F50,Fig. S12,G23,50 (Fructose feeding mM),23,747,1.04,1.036925229001757,3.07e-03
+S12-F50,Fig. S12,G24,50 (Fructose feeding mM),24,748,1.08,1.0768082279789772,3.19e-03
+S12-F50,Fig. S12,G25,50 (Fructose feeding mM),25,749,1.6,1.6042418308907074,-4.24e-03
+S12-F50,Fig. S12,G26,50 (Fructose feeding mM),26,750,0.93,0.930718756661268,-7.19e-04
+S12-F50,Fig. S12,G27,50 (Fructose feeding mM),27,751,1.07,1.0725875822603543,-2.59e-03
+S12-F50,Fig. S12,G28,50 (Fructose feeding mM),28,752,1.85,1.8459394129792475,4.06e-03
+S12-F50,Fig. S12,G29,50 (Fructose feeding mM),29,753,1.07,1.0656222147369403,4.38e-03
+S12-F50,Fig. S12,G30,50 (Fructose feeding mM),30,754,0.47,0.4734624367377417,-3.46e-03
+S12-F50,Fig. S12,G31,50 (Fructose feeding mM),31,755,1.28,1.2764469539108623,3.55e-03
+S12-F50,Fig. S12,G32,50 (Fructose feeding mM),32,756,0.24,0.23593569620880694,4.06e-03
+S12-F50,Fig. S12,G33,50 (Fructose feeding mM),33,758,0.91,0.914101400530972,-4.10e-03
+S12-F50,Fig. S12,G34,50 (Fructose feeding mM),34,759,0.23,0.22934956583212263,6.50e-04
+S12-F50,Fig. S12,G35,50 (Fructose feeding mM),35,760,1.41,1.4066461502878296,3.35e-03
+S12-F50,Fig. S12,G36,50 (Fructose feeding mM),36,761,0.9,0.8971367574481485,2.86e-03
+S12-F50,Fig. S12,G37,50 (Fructose feeding mM),37,762,0.46,0.46356576944935235,-3.57e-03
+S12-F50,Fig. S12,G38,50 (Fructose feeding mM),38,763,2.14,2.1360283049812363,3.97e-03
+S12-F50,Fig. S12,G39,50 (Fructose feeding mM),39,764,0.92,0.9230416191748065,-3.04e-03
+S12-F50,Fig. S12,G40,50 (Fructose feeding mM),40,765,2,1.99519339798344,4.81e-03
+S12-F50,Fig. S12,G41,50 (Fructose feeding mM),41,766,0.92,0.9206052657025214,-6.05e-04
+S12-F50,Fig. S12,G42,50 (Fructose feeding mM),42,767,0.77,0.7695033408931932,4.97e-04
+S12-F50,Fig. S12,G43,50 (Fructose feeding mM),43,768,1.26,1.2614226885180002,-1.42e-03
+S12-F50,Fig. S12,G44,50 (Fructose feeding mM),44,769,1.72,1.720921691657868,-9.22e-04
+S12-F50,Fig. S12,G45,50 (Fructose feeding mM),45,770,2.89,2.8940425330395394,-4.04e-03
+S12-F50,Fig. S12,G46,50 (Fructose feeding mM),46,771,0.28,0.2755378901255289,4.46e-03
+S12-F50,Fig. S12,G47,50 (Fructose feeding mM),47,772,0.87,0.8715990989514909,-1.60e-03
+S12-F50,Fig. S12,G48,50 (Fructose feeding mM),48,773,1.75,1.7544399152159276,-4.44e-03
+S12-F50,Fig. S12,G49,50 (Fructose feeding mM),49,774,1.24,1.2391341577091548,8.66e-04
+S12-F50,Fig. S12,G50,50 (Fructose feeding mM),50,775,0.87,0.8688594631169284,1.14e-03
+S12-F50,Fig. S12,G51,50 (Fructose feeding mM),51,777,0.8,0.8049392166170337,-4.94e-03
+S12-F50,Fig. S12,G52,50 (Fructose feeding mM),52,778,0.87,0.8706722640792135,-6.72e-04
+S12-F50,Fig. S12,G53,50 (Fructose feeding mM),53,779,0.94,0.9427557519785053,-2.76e-03
+S12-F50,Fig. S12,G54,50 (Fructose feeding mM),54,780,2.13,2.1285692556089466,1.43e-03
+S12-F50,Fig. S12,G55,50 (Fructose feeding mM),55,781,0.68,0.6766421123467323,3.36e-03
+S12-F50,Fig. S12,G56,50 (Fructose feeding mM),56,783,1.35,1.3475031514717892,2.50e-03
+S12-F50,Fig. S12,G57,50 (Fructose feeding mM),57,784,0.92,0.921632351326722,-1.63e-03
+S12-F50,Fig. S12,G58,50 (Fructose feeding mM),58,785,0.86,0.8569575198516188,3.04e-03
+S12-F50,Fig. S12,G59,50 (Fructose feeding mM),59,786,1.44,1.444897713999481,-4.90e-03
+S12-F50,Fig. S12,G60,50 (Fructose feeding mM),60,788,0.61,0.6124392230673315,-2.44e-03
+S12-F50,Fig. S12,G61,50 (Fructose feeding mM),61,789,0.89,0.8925837202243537,-2.58e-03
+S12-F50,Fig. S12,G62,50 (Fructose feeding mM),62,790,1.42,1.423703361032308,-3.70e-03
+S12-F50,Fig. S12,G63,50 (Fructose feeding mM),63,791,0.82,0.8172953826709473,2.70e-03
+S12-F50,Fig. S12,G64,50 (Fructose feeding mM),64,792,0.3,0.2964030763121239,3.60e-03
+S12-F50,Fig. S12,G65,50 (Fructose feeding mM),65,793,1.26,1.2607962800188082,-7.96e-04
+S12-F50,Fig. S12,G66,50 (Fructose feeding mM),66,794,1.01,1.013612323564087,-3.61e-03
+S12-F50,Fig. S12,G67,50 (Fructose feeding mM),67,795,1.08,1.077370170776693,2.63e-03
+S12-F50,Fig. S12,G68,50 (Fructose feeding mM),68,796,1.81,1.809599305846505,4.01e-04
+S12-F50,Fig. S12,G69,50 (Fructose feeding mM),69,797,0.62,0.6204456778517662,-4.46e-04
+S12-F50,Fig. S12,G70,50 (Fructose feeding mM),70,798,0.13,0.12555910160664296,4.44e-03
+S12-F50,Fig. S12,G71,50 (Fructose feeding mM),71,799,0.1,0.10399118227276649,-3.99e-03
+S12-F50,Fig. S12,G72,50 (Fructose feeding mM),72,800,0.28,0.2832470485467312,-3.25e-03
+S12-F50,Fig. S12,G73,50 (Fructose feeding mM),73,802,0.97,0.9655452199157113,4.45e-03
+S12-F50,Fig. S12,G74,50 (Fructose feeding mM),74,803,2.27,2.2676725113381964,2.33e-03
+S12-F50,Fig. S12,G75,50 (Fructose feeding mM),75,804,0.93,0.9303429540042133,-3.43e-04
+S12-F50,Fig. S12,G76,50 (Fructose feeding mM),76,805,1.54,1.544065987008168,-4.07e-03
+S12-F50,Fig. S12,G77,50 (Fructose feeding mM),77,806,0.23,0.22818257237399076,1.82e-03
+S1-D,Fig. S1,D3,Ctrl (Root biomass g; B),3,778,0.76,0.7630492183083467,-3.05e-03
+S1-D,Fig. S1,D4,Ctrl (Root biomass g; B),4,779,0.78,0.7836445005652872,-3.64e-03
+S1-D,Fig. S1,D5,Ctrl (Root biomass g; B),5,780,1.12,1.1224483587454135,-2.45e-03
+S1-D,Fig. S1,D6,Ctrl (Root biomass g; B),6,781,0.71,0.7076120320990664,2.39e-03
+S1-D,Fig. S1,D7,Ctrl (Root biomass g; B),7,782,0.48,0.4847899398362729,-4.79e-03
+S1-D,Fig. S1,D8,Ctrl (Root biomass g; B),8,783,0.9,0.8992866147062255,7.13e-04
+S1-D,Fig. S1,D9,Ctrl (Root biomass g; B),9,784,0.78,0.7776092432362063,2.39e-03
+S1-D,Fig. S1,D10,Ctrl (Root biomass g; B),10,785,0.76,0.7591307199576054,8.69e-04
+S1-D,Fig. S1,D11,Ctrl (Root biomass g; B),11,786,0.93,0.9271136325712803,2.89e-03
+S1-D,Fig. S1,D12,Ctrl (Root biomass g; B),12,787,0.22,0.21866520918569077,1.33e-03
+S1-D,Fig. S1,D13,Ctrl (Root biomass g; B),13,788,0.69,0.689268349447809,7.32e-04
+S1-D,Fig. S1,D14,Ctrl (Root biomass g; B),14,789,0.77,0.7693096343498154,6.90e-04
+S1-D,Fig. S1,D15,Ctrl (Root biomass g; B),15,790,0.92,0.921058103152088,-1.06e-03
+S1-D,Fig. S1,D16,Ctrl (Root biomass g; B),16,791,0.75,0.7477986807631278,2.20e-03
+S1-D,Fig. S1,D17,Ctrl (Root biomass g; B),17,792,0.6,0.5989723075177498,1.03e-03
+S1-E,Fig. S1,E3,W + W (Root biomass g; B),3,793,0.71,0.7058849171468875,4.12e-03
+S1-E,Fig. S1,E4,W + W (Root biomass g; B),4,794,0.65,0.6529169264780187,-2.92e-03
+S1-E,Fig. S1,E5,W + W (Root biomass g; B),5,795,0.67,0.6665793223092914,3.42e-03
+S1-E,Fig. S1,E6,W + W (Root biomass g; B),6,796,0.82,0.8234855655385368,-3.49e-03
+S1-E,Fig. S1,E7,W + W (Root biomass g; B),7,797,0.57,0.5686669309682356,1.33e-03
+S1-E,Fig. S1,E8,W + W (Root biomass g; B),8,798,0.46,0.4626198074871378,-2.62e-03
+S1-E,Fig. S1,E9,W + W (Root biomass g; B),9,799,0.46,0.45799811048702144,2.00e-03
+S1-E,Fig. S1,E10,W + W (Root biomass g; B),10,800,0.5,0.4964100818314424,3.59e-03
+S1-E,Fig. S1,E11,W + W (Root biomass g; B),11,801,0.44,0.44185241300179057,-1.85e-03
+S1-E,Fig. S1,E12,W + W (Root biomass g; B),12,802,0.64,0.642616832839081,-2.62e-03
+S1-E,Fig. S1,E13,W + W (Root biomass g; B),13,803,0.92,0.9216441095724707,-1.64e-03
+S1-E,Fig. S1,E14,W + W (Root biomass g; B),14,804,0.64,0.63507349014376,4.93e-03
+S1-E,Fig. S1,E15,W + W (Root biomass g; B),15,805,0.77,0.7665855686446075,3.41e-03
+S1-E,Fig. S1,E16,W + W (Root biomass g; B),16,806,0.48,0.484610551222998,-4.61e-03
+S1-F,Fig. S1,F3,W + OS (Root biomass g; B),3,808,0.53,0.534914244389385,-4.91e-03
+S1-F,Fig. S1,F4,W + OS (Root biomass g; B),4,809,0.4,0.3967560982117405,3.24e-03
+S1-F,Fig. S1,F5,W + OS (Root biomass g; B),5,810,0.57,0.5677893902202066,2.21e-03
+S1-F,Fig. S1,F6,W + OS (Root biomass g; B),6,811,0.55,0.5541071067899106,-4.11e-03
+S1-F,Fig. S1,F7,W + OS (Root biomass g; B),7,812,0.36,0.3550905156622567,4.91e-03
+S1-F,Fig. S1,F8,W + OS (Root biomass g; B),8,813,0.33,0.3342062037058038,-4.21e-03
+S1-F,Fig. S1,F9,W + OS (Root biomass g; B),9,814,0.8,0.8036726081401653,-3.67e-03
+S1-F,Fig. S1,F10,W + OS (Root biomass g; B),10,815,0.42,0.4211175995460285,-1.12e-03
+S1-F,Fig. S1,F11,W + OS (Root biomass g; B),11,816,0.45,0.45099290013212956,-9.93e-04
+S1-F,Fig. S1,F12,W + OS (Root biomass g; B),12,817,0.44,0.44181809630589586,-1.82e-03
+S1-F,Fig. S1,F13,W + OS (Root biomass g; B),13,818,0.36,0.3647689679189436,-4.77e-03
+S1-F,Fig. S1,F14,W + OS (Root biomass g; B),14,819,0.31,0.31095360844550324,-9.54e-04
+S1-F,Fig. S1,F15,W + OS (Root biomass g; B),15,820,0.28,0.2796397227928946,3.60e-04
+S6-H-WT,Fig. S6,A23,WT (Early height cm; H),23,0,17,16.96,4.00e-02
+S6-H-WT,Fig. S6,A24,WT (Early height cm; H),24,1,24.4,24.39,1.00e-02
+S6-H-WT,Fig. S6,A25,WT (Early height cm; H),25,2,28.4,28.42,-2.00e-02
+S6-H-WT,Fig. S6,A26,WT (Early height cm; H),26,3,11.3,11.27,3.00e-02
+S6-H-WT,Fig. S6,A27,WT (Early height cm; H),27,4,25.2,25.15,5.00e-02
+S6-H-WT,Fig. S6,A28,WT (Early height cm; H),28,5,25.5,25.53,-3.00e-02
+S6-H-WT,Fig. S6,A29,WT (Early height cm; H),29,6,20.1,20.13,-3.00e-02
+S6-H-WT,Fig. S6,A30,WT (Early height cm; H),30,7,20.3,20.27,3.00e-02
+S6-H-WT,Fig. S6,A31,WT (Early height cm; H),31,8,20.2,20.18,2.00e-02
+S6-H-WT,Fig. S6,A32,WT (Early height cm; H),32,9,18.6,18.55,5.00e-02
+S6-H-WT,Fig. S6,A33,WT (Early height cm; H),33,10,20.6,20.61,-1.00e-02
+S6-H-WT,Fig. S6,A34,WT (Early height cm; H),34,11,18,18.01,-1.00e-02
+S6-H-WT,Fig. S6,A35,WT (Early height cm; H),35,12,19.1,19.12,-2.00e-02
+S6-H-WT,Fig. S6,A36,WT (Early height cm; H),36,13,23.3,23.32,-2.00e-02
+S6-H-WT,Fig. S6,A37,WT (Early height cm; H),37,14,27.8,27.8,0
+S6-H-KD1,Fig. S6,B23,SWEET11-KD-1 (Early height cm; H),23,15,33.2,33.23,-3.00e-02
+S6-H-KD1,Fig. S6,B24,SWEET11-KD-1 (Early height cm; H),24,16,30.4,30.42,-2.00e-02
+S6-H-KD1,Fig. S6,B25,SWEET11-KD-1 (Early height cm; H),25,17,27.6,27.62,-2.00e-02
+S6-H-KD1,Fig. S6,B26,SWEET11-KD-1 (Early height cm; H),26,18,28.1,28.14,-4.00e-02
+S6-H-KD1,Fig. S6,B27,SWEET11-KD-1 (Early height cm; H),27,19,50.9,50.91,-1.00e-02
+S6-H-KD1,Fig. S6,B28,SWEET11-KD-1 (Early height cm; H),28,20,34.9,34.94,-4.00e-02
+S6-H-KD1,Fig. S6,B29,SWEET11-KD-1 (Early height cm; H),29,21,30.6,30.57,3.00e-02
+S6-H-KD1,Fig. S6,B30,SWEET11-KD-1 (Early height cm; H),30,22,30.9,30.92,-2.00e-02
+S6-H-KD1,Fig. S6,B31,SWEET11-KD-1 (Early height cm; H),31,23,37.2,37.22,-2.00e-02
+S6-H-KD1,Fig. S6,B32,SWEET11-KD-1 (Early height cm; H),32,24,29.1,29.14,-4.00e-02
+S6-H-KD1,Fig. S6,B33,SWEET11-KD-1 (Early height cm; H),33,25,23.9,23.86,4.00e-02
+S6-H-KD1,Fig. S6,B34,SWEET11-KD-1 (Early height cm; H),34,26,38,38.02,-2.00e-02
+S6-H-KD1,Fig. S6,B35,SWEET11-KD-1 (Early height cm; H),35,27,26.8,26.83,-3.00e-02
+S6-H-KD1,Fig. S6,B36,SWEET11-KD-1 (Early height cm; H),36,28,33.9,33.89,1.00e-02
+S6-H-KD1,Fig. S6,B37,SWEET11-KD-1 (Early height cm; H),37,29,27.5,27.45,5.00e-02
+S6-H-KD6,Fig. S6,C23,SWEET11-KD-6 (Early height cm; H),23,45,24.2,24.19,1.00e-02
+S6-H-KD6,Fig. S6,C24,SWEET11-KD-6 (Early height cm; H),24,46,23.4,23.36,4.00e-02
+S6-H-KD6,Fig. S6,C25,SWEET11-KD-6 (Early height cm; H),25,47,22.5,22.49,1.00e-02
+S6-H-KD6,Fig. S6,C26,SWEET11-KD-6 (Early height cm; H),26,48,26.9,26.86,4.00e-02
+S6-H-KD6,Fig. S6,C27,SWEET11-KD-6 (Early height cm; H),27,49,27,27.02,-2.00e-02
+S6-H-KD6,Fig. S6,C28,SWEET11-KD-6 (Early height cm; H),28,50,19.2,19.16,4.00e-02
+S6-H-KD6,Fig. S6,C29,SWEET11-KD-6 (Early height cm; H),29,51,26.5,26.51,-1.00e-02
+S6-H-KD6,Fig. S6,C30,SWEET11-KD-6 (Early height cm; H),30,52,23.4,23.35,5.00e-02
+S6-H-KD6,Fig. S6,C31,SWEET11-KD-6 (Early height cm; H),31,53,23.9,23.91,-1.00e-02
+S6-H-KD6,Fig. S6,C32,SWEET11-KD-6 (Early height cm; H),32,54,29,29.03,-3.00e-02
+S6-H-KD6,Fig. S6,C33,SWEET11-KD-6 (Early height cm; H),33,55,33.4,33.38,2.00e-02
+S6-H-KD6,Fig. S6,C34,SWEET11-KD-6 (Early height cm; H),34,56,39.9,39.89,1.00e-02
+S6-H-KD6,Fig. S6,C35,SWEET11-KD-6 (Early height cm; H),35,57,25.4,25.36,4.00e-02
+S6-H-KD6,Fig. S6,C36,SWEET11-KD-6 (Early height cm; H),36,58,39.6,39.64,-4.00e-02
+S6-H-KD6,Fig. S6,C37,SWEET11-KD-6 (Early height cm; H),37,59,23.1,23.05,5.00e-02
+S6-J-WT,Fig. S6,I23,WT (Root biomass g; J),23,150,0.72,0.72,0
+S6-J-WT,Fig. S6,I24,WT (Root biomass g; J),24,151,0.82,0.8200000000000001,-1.11e-16
+S6-J-WT,Fig. S6,I25,WT (Root biomass g; J),25,152,1.12,1.12,0
+S6-J-WT,Fig. S6,I26,WT (Root biomass g; J),26,153,0.62,0.62,0
+S6-J-WT,Fig. S6,I27,WT (Root biomass g; J),27,154,0.82,0.8200000000000001,-1.11e-16
+S6-J-WT,Fig. S6,I28,WT (Root biomass g; J),28,155,1.08,1.08,0
+S6-J-WT,Fig. S6,I29,WT (Root biomass g; J),29,156,0.76,0.76,0
+S6-J-WT,Fig. S6,I30,WT (Root biomass g; J),30,157,0.58,0.58,0
+S6-J-WT,Fig. S6,I31,WT (Root biomass g; J),31,158,0.62,0.62,0
+S6-J-WT,Fig. S6,I32,WT (Root biomass g; J),32,159,0.72,0.72,0
+S6-J-WT,Fig. S6,I33,WT (Root biomass g; J),33,160,0.64,0.64,0
+S6-J-WT,Fig. S6,I34,WT (Root biomass g; J),34,161,0.74,0.74,0
+S6-J-WT,Fig. S6,I35,WT (Root biomass g; J),35,162,0.72,0.72,0
+S6-J-WT,Fig. S6,I36,WT (Root biomass g; J),36,163,0.76,0.76,0
+S6-J-WT,Fig. S6,I37,WT (Root biomass g; J),37,164,0.88,0.88,0
+S6-J-KD1,Fig. S6,J23,SWEET11-KD-1 (Root biomass g; J),23,195,0.66,0.66,0
+S6-J-KD1,Fig. S6,J24,SWEET11-KD-1 (Root biomass g; J),24,196,0.68,0.68,0
+S6-J-KD1,Fig. S6,J25,SWEET11-KD-1 (Root biomass g; J),25,197,0.22,0.22,0
+S6-J-KD1,Fig. S6,J26,SWEET11-KD-1 (Root biomass g; J),26,198,0.54,0.54,0
+S6-J-KD1,Fig. S6,J28,SWEET11-KD-1 (Root biomass g; J),28,200,0.64,0.64,0
+S6-J-KD1,Fig. S6,J29,SWEET11-KD-1 (Root biomass g; J),29,201,0.7,0.7000000000000001,-1.11e-16
+S6-J-KD1,Fig. S6,J30,SWEET11-KD-1 (Root biomass g; J),30,202,0.56,0.56,0
+S6-J-KD1,Fig. S6,J31,SWEET11-KD-1 (Root biomass g; J),31,203,0.72,0.72,0
+S6-J-KD1,Fig. S6,J32,SWEET11-KD-1 (Root biomass g; J),32,204,0.6,0.6,0
+S6-J-KD1,Fig. S6,J33,SWEET11-KD-1 (Root biomass g; J),33,205,0.72,0.72,0
+S6-J-KD1,Fig. S6,J34,SWEET11-KD-1 (Root biomass g; J),34,206,1.06,1.06,0
+S6-J-KD1,Fig. S6,J35,SWEET11-KD-1 (Root biomass g; J),35,207,0.84,0.84,0
+S6-J-KD1,Fig. S6,J36,SWEET11-KD-1 (Root biomass g; J),36,208,0.5,0.5,0
+S6-J-KD1,Fig. S6,J37,SWEET11-KD-1 (Root biomass g; J),37,209,0.16,0.16,0
+S6-J-KD6,Fig. S6,K24,SWEET11-KD-6 (Root biomass g; J),24,181,0.38,0.38,0
+S6-J-KD6,Fig. S6,K25,SWEET11-KD-6 (Root biomass g; J),25,182,0.56,0.56,0
+S6-J-KD6,Fig. S6,K26,SWEET11-KD-6 (Root biomass g; J),26,183,0.46,0.46,0
+S6-J-KD6,Fig. S6,K27,SWEET11-KD-6 (Root biomass g; J),27,184,0.54,0.54,0
+S6-J-KD6,Fig. S6,K28,SWEET11-KD-6 (Root biomass g; J),28,185,0.72,0.72,0
+S6-J-KD6,Fig. S6,K29,SWEET11-KD-6 (Root biomass g; J),29,186,0.58,0.58,0
+S6-J-KD6,Fig. S6,K30,SWEET11-KD-6 (Root biomass g; J),30,187,0.32,0.32,0
+S6-J-KD6,Fig. S6,K31,SWEET11-KD-6 (Root biomass g; J),31,188,0.52,0.52,0
+S6-J-KD6,Fig. S6,K32,SWEET11-KD-6 (Root biomass g; J),32,189,0.36,0.36,0
+S6-J-KD6,Fig. S6,K33,SWEET11-KD-6 (Root biomass g; J),33,190,0.32,0.32,0
+S6-J-KD6,Fig. S6,K35,SWEET11-KD-6 (Root biomass g; J),35,192,0.28,0.28,0
+S6-J-KD6,Fig. S6,K36,SWEET11-KD-6 (Root biomass g; J),36,193,0.48,0.48,0
+S6-J-KD6,Fig. S6,K37,SWEET11-KD-6 (Root biomass g; J),37,194,0.74,0.74,0
+S22-F,Fig. S22,F24,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),24,519,1.26,1.260063,-6.30e-05
+S22-F,Fig. S22,F25,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),25,520,1.32,1.320066,-6.60e-05
+S22-F,Fig. S22,F26,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),26,521,0.67,0.6733669999999999,-3.37e-03
+S22-F,Fig. S22,F27,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),27,522,1.25,1.253396,-3.40e-03
+S22-F,Fig. S22,F28,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),28,523,0.73,0.73337,-3.37e-03
+S22-F,Fig. S22,F29,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),29,524,0.46,0.46002299999999996,-2.30e-05
+S22-F,Fig. S22,F30,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),30,525,0.39,0.39335299999999995,-3.35e-03
+S22-F,Fig. S22,F31,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),31,526,0.59,0.593363,-3.36e-03
+S22-F,Fig. S22,F32,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),32,527,0.83,0.826708,3.29e-03
+S22-F,Fig. S22,F33,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),33,528,0.72,0.720036,-3.60e-05
+S22-F,Fig. S22,F34,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),34,529,0.81,0.8133739999999999,-3.37e-03
+S22-F,Fig. S22,F35,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),35,530,0.81,0.8133739999999999,-3.37e-03
+S22-F,Fig. S22,F36,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),36,531,1.02,1.020051,-5.10e-05
+S22-F,Fig. S22,F37,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),37,532,0.63,0.626698,3.30e-03
+S22-F,Fig. S22,F38,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),38,533,1.39,1.386736,3.26e-03
+S22-F,Fig. S22,F39,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),39,534,0.91,0.906712,3.29e-03
+S22-F,Fig. S22,F40,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),40,535,0.25,0.25334599999999996,-3.35e-03
+S22-F,Fig. S22,F41,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),41,536,0.62,0.620031,-3.10e-05
+S22-F,Fig. S22,F42,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),42,537,0.94,0.9400469999999999,-4.70e-05
+S22-F,Fig. S22,F43,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),43,538,0.57,0.566695,3.31e-03
+S22-F,Fig. S22,F44,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),44,539,0.87,0.873377,-3.38e-03
+S22-F,Fig. S22,F45,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),45,540,0.91,0.906712,3.29e-03
+S22-F,Fig. S22,F46,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),46,541,1.25,1.253396,-3.40e-03
+S22-F,Fig. S22,F47,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),47,542,0.47,0.47335699999999997,-3.36e-03
+S22-F,Fig. S22,F48,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),48,543,0.73,0.726703,3.30e-03
+S22-F,Fig. S22,F49,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),49,544,0.51,0.5066919999999999,3.31e-03
+S22-F,Fig. S22,F50,Intensive herbivory (Systemic immature leaves; SWEET11 transcript abundance C),50,545,0.28,0.280014,-1.40e-05
