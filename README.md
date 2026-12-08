@@ -86,6 +86,36 @@ Generated values are rounded as printed; `*` marks a cell that does not reproduc
 <tr><td>23</td><td>17</td><td>17.0</td><td>33.2</td><td>33.2</td><td>24.2</td><td>24.2</td><td>0.72</td><td>0.72</td><td>0.66</td><td>0.66</td><td>0.38</td><td>-0.04*</td></tr><tr><td>24</td><td>24.4</td><td>24.4</td><td>30.4</td><td>30.4</td><td>23.4</td><td>23.4</td><td>0.82</td><td>0.82</td><td>0.68</td><td>0.68</td><td>0.38</td><td>0.38</td></tr><tr><td>25</td><td>28.4</td><td>28.4</td><td>27.6</td><td>27.6</td><td>22.5</td><td>22.5</td><td>1.12</td><td>1.12</td><td>0.22</td><td>0.22</td><td>0.56</td><td>0.56</td></tr><tr><td colspan="13">…</td></tr><tr><td>37</td><td>27.8</td><td>27.8</td><td>27.5</td><td>27.5</td><td>23.1</td><td>23.1</td><td>0.88</td><td>0.88</td><td>0.16</td><td>0.16</td><td>0.74</td><td>0.74</td></tr>
 </table>
 
+## Figure overlays
+
+The figures are raster images, so each bar or box is recomputed from Data S4 and drawn on the published panel with the panel's own tick marks (`make_overlays.py`). Red ring: mean of the published column, which sits on the bar top or on the box's mean triangle. Black +: the same mean with the generated values in place of the reproduced cells, with caps at ± SEM (bars) or dashes at the quartiles, median and whisker ends (boxes). Grey ring: a column of the same panel with no reproduced cell. Fig. 1I and S1B are relative to the panel's Ctrl mean, as published. Each reproduced column is labelled with its stream positions and recipe.
+
+![Figure 1I: 384 of 643 values reproduced](overlays/figure_1I_overlay.png)
+
+Figure 1I of Mao et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 5B: 147 of 281 values reproduced](overlays/figure_5B_overlay.png)
+
+Figure 5B of Mao et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure S1B: 42 of 43 values reproduced](overlays/figure_S1_overlay.png)
+
+Figure S1B of Mao et al. 2025 (CC BY 4.0), with markers added.
+
+![Figures S6H and S6J: 87 of 90 values reproduced](overlays/figure_S6_overlay.png)
+
+Figures S6H and S6J of Mao et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure S12A: 300 of 572 values reproduced](overlays/figure_S12_overlay.png)
+
+Figure S12A of Mao et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure S22F: 27 of 71 values reproduced](overlays/figure_S22_overlay.png)
+
+Figure S22F of Mao et al. 2025 (CC BY 4.0), with markers added.
+
+In Fig. S12A the glucose 100 mM box (no reproduced cell) is drawn about 0.1 mg higher than its sheet column (sheet mean 1.00, median 0.96); its grey ring marks the sheet's mean. Panel S6I (aboveground biomass) is not part of the finding and has no markers.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Sample sizes.** Fig. 1I columns have 65-77 values and Fig. 5B columns 63-75, exactly the legends' "n = 65 to 77" and "n = 63 to 75".
@@ -111,7 +141,7 @@ Generated values are rounded as printed; `*` marks a cell that does not reproduc
 ## Open checks
 
 - Whether the authors' own raw data (not provided here) agree with these columns.
-- The supplementary figures were not compared with the sheets.
+- Figure panels other than those in "Figure overlays" were not compared with the sheets.
 
 ## Status
 
@@ -179,6 +209,7 @@ cover the rest of the reproduction.
 | `checks.py` | the numbered observations above |
 | `compare.csv` | 987 reproduced cells: published, generated, diff |
 | `not_reproduced.csv` | 60 non-matching cells of the same columns |
+| `make_overlays.py`, `overlays/` | the generated values drawn on Figs. 1I, 5B, S1B, S6H/J, S12A and S22F (needs the article and supplementary PDFs in `sources/`) |
 | `transcribe_xlsx.py` | rebuilds the transcription from the workbook (needs openpyxl) |
 | `screen/` | input and output of the `rngdetect` screen of unexplained columns |
 | `requirements.txt` | `numpy`, `scipy` |
@@ -190,6 +221,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python make_overlays.py
 Rscript replay.R
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
