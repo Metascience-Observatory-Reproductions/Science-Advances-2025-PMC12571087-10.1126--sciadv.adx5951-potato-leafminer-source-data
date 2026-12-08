@@ -88,7 +88,7 @@ Generated values are rounded as printed; `*` marks a cell that does not reproduc
 
 ## Figure overlays
 
-The figures are raster images, so each bar or box is recomputed from Data S4 and drawn on the published panel with the panel's own tick marks (`make_overlays.py`). Red ring: mean of the published column, which sits on the bar top or on the box's mean triangle. Black +: the same mean with the generated values in place of the reproduced cells, with caps at ± SEM (bars) or dashes at the quartiles, median and whisker ends (boxes). Grey ring: a column of the same panel with no reproduced cell. Fig. 1I and S1B are relative to the panel's Ctrl mean, as published. Each reproduced column is labelled with its stream positions and recipe.
+The figures are raster images, so each bar or box is recomputed from Data S4 and drawn on the published panel with the panel's own tick marks (`make_overlays.py`). Red ring: mean of the published column, which sits on the bar top or on the box's mean triangle. Black +: the same mean with the generated values in place of the reproduced cells, with caps at ± SEM (bars) or dashes at the quartiles, median and whisker ends (boxes). Grey ring (legend: "column's data not matched to an RNG-generated output"): a column of the same panel with no reproduced cell; it still marks the sheet mean. Fig. 1I and S1B are relative to the panel's Ctrl mean, as published. Each reproduced column is labelled with its stream positions and recipe.
 
 ![Figure 1I: 384 of 643 values reproduced](overlays/figure_1I_overlay.png)
 

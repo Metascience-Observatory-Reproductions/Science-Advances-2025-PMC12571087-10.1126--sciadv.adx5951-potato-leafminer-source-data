@@ -212,7 +212,7 @@ def draw(fig, cells, gen, info):
     hand = [plt.Line2D([], [], ls="", marker="o", mfc="none", mec="red", ms=8, label="mean of the published column"),
             plt.Line2D([], [], ls="", marker="+", color="black", ms=9, mew=1.5,
                        label="mean with generated values (caps: ± SEM; dashes: box quartiles, median, whiskers)"),
-            plt.Line2D([], [], ls="", marker="o", mfc="none", mec="0.45", ms=8, label="column not reproduced")]
+            plt.Line2D([], [], ls="", marker="o", mfc="none", mec="0.45", ms=8, label="column's data not matched to an RNG-generated output")]
     f.legend(handles=hand, loc="lower center", ncol=1, fontsize=8.5, frameon=False, borderaxespad=0.2,
              title=f"largest |published − generated| in this figure: {worst:.2g}", title_fontsize=8.5)
     OUT.mkdir(exist_ok=True)
